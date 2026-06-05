@@ -1,0 +1,151 @@
+﻿350
+P35 Test commands
+Firstly use ssh to remotely connect with UUT:
+ssh root@p35x1.local -o StrictHostKeychecking=no
+C:\Users\jdu&gt; ssh root@p35x1.local -o StrictHostKeychecking=no
+@    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @
+IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!
+Someone could be eavesdropping on you right now (man-in-the-middle attack)!
+It is also possible that a host key has just been changed.
+The fingerprint for the RSA key sent by the remote host is
+SHA256:ymqIac87KITfEjTWlRb2jRmNHfXg1f8zAHAUPXUtwDU.
+Please contact your system administrator.
+Add correct host key in C:\\Users\\jdu/.ssh/known_hosts to get rid of this message.
+Offending RSA key in C:\\Users\\jdu/.ssh/known_hosts:1
+Password authentication is disabled to avoid man-in-the-middle attacks.
+Keyboard-interactive authentication is disabled to avoid man-in-the-middle attacks.
+root@p35x1:~#
+Note: -o StrictHostKeychecking=no (get rid of strict host key checking)
+Read MCU
+Read SOC ID
+root@p35x1:~# cat /sys/devices/soc0/soc_id
+MX8MP
+Get revision &quot;1.1&quot;
+root@p35x1:~#  cat /sys/devices/soc0/revision
+1.1
+Read serial number
+root@p35x1:~#  cat /sys/devices/soc0/serial_number
+0D2D78006C0EB23A
+ssh root@p35x1 -batch &quot;cat /sys/devices/soc0/serial_number&quot;
+we can use more command-lines to read the data.
+Read Firmware Version
+???? No command.
+DSP test
+DSP ID
+root@p35x1:~#  dspparam -i
+DSP Param: Check Chip ID.
+P35HwDspInterface underway:
+P35HwDspInterface: Detected P35 IO.
+Send Resync
+ResyncDone
+Send Invalid 1
+Send Invalid 2
+Send Invalid 3
+28240cb
+DDR3 Test
+root@p35x1:~# dspparam -r 1
+DSP Param: Run RAM Test.
+P35HwDspInterface underway:
+P35HwDspInterface: Detected P35 IO.
+Send Resync
+ResyncDone
+Send Invalid 1
+Send Invalid 2
+Send Invalid 3
+0
+RTC
+C:\Users\jdu&gt;ssh -o StrictHostKeychecking=no root@p35x1 /sbin/ date 040214082024.44;/sbin/hwclock -w -l;
+--note: First set system time to P35. And then read RTC/date&amp;time.
+root@p35x1:~# cat /sys/class/rtc/rtc0/name
+rtc-pcf85063 0-0051
+root@p35x1:~# cat /sys/class/rtc/rtc0/date
+2024-04-02
+root@p35x1:~# cat /sys/class/rtc/rtc0/time
+14:12:15
+Wait 5 seconds, read current time again. Confirm clock has advanced by 5 seconds
+root@p35x1:~# cat /sys/class/rtc/rtc0/time
+14:12:20
+--RTC date/time is set according to our test PC’s system time (China time).
+But after re-booted, system time is changed to UTC time in the LCD.
+root@p35x1:~# date -s &quot;20100415 16:02:00&quot; -u
+Thu Apr 15 16:02:00 UTC 2010
+root@p35x1:~# hwclock -w
+root@p35x1:~# cat /sys/class/rtc/rtc0/time
+16:02:13
+DDR4 Test (Memory check)
+root@p35x1:~# memtester 64MB 1
+memtester version 4.5.1 (64-bit)
+Copyright (C) 2001-2020 Charles Cazabon.
+Licensed under the GNU General Public License version 2 (only).
+pagesize is 4096
+pagesizemask is 0xfffffffffffff000
+want 64MB (67108864 bytes)
+got  64MB (67108864 bytes), trying mlock ...locked.
+Loop 1/1:
+Stuck Address       : ok
+Random Value        : ok
+Compare XOR         : ok
+Compare SUB         : ok
+Compare MUL         : ok
+Compare DIV         : ok
+Compare OR          : ok
+Compare AND         : ok
+Sequential Increment: ok
+Solid Bits          : ok
+Block Sequential    : ok
+Checkerboard        : ok
+Bit Spread          : ok
+Bit Flip            : ok
+Walking Ones        : ok
+Walking Zeroes      : ok
+I only use 64MB to test it, but it still takes more 1min to check it. It is better that we can use 32M to test it.
+eMMC Test
+root@p35x1:~# fdisk -l
+Disk /dev/mmcblk2: 14.56 GiB, 15634268160 bytes, 30535680 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: 6AB57D6F-CA94-4931-A21C-F516BA12B004
+Device            Start      End  Sectors  Size Type
+/dev/mmcblk2p1   204800   450559   245760  120M Microsoft basic data
+/dev/mmcblk2p2   450560  8642559  8192000  3.9G Linux filesystem
+/dev/mmcblk2p3  8642560  8888319   245760  120M Microsoft basic data
+/dev/mmcblk2p4  8888320 17080319  8192000  3.9G Linux filesystem
+/dev/mmcblk2p5 17080320 30533631 13453312  6.4G Linux filesystem
+&gt;&gt; it is better to return a Pass/Fail.
+Read eMMC’s ID.
+Cat /sys/block/mmcblk2/device/type: MMC
+Read status of emmc:
+mmc status get /dev/mmcblk2
+SEND_STATUS response: 0x00000900
+Read SD card:
+cat /sys/block/mmcblk1/device/type
+Expect: SD
+I2C to PMIC -- read the PCA9450 device ID
+root@p35x1:~#  i2cget -f -y 0 0x25 0
+0x31
+Check IO FPGA to UI FPGA
+Read UI FPGA ID
+root@p35x1:~# fpgatransfer 0x03 0x04 0x01 0x00 0x00 0x00 0x00 0x00
+0x61 0x63 0x6b 0x00 0x50 0x35 0x55 0x49
+Read UI FPGA i2c device id:
+root@p35x1:~# i2ctransfer -y 8 w4@0x40 0xe0 0x00 0x00 0x00 r4
+0x01 0x2b 0x20 0x43
+Read phantom_power (48V)
+root@p35x1:~# echo 1 &gt; /sys/class/p35-audio-io/p35-audio-io/state/phantom_power
+Measure TP_+48V1 voltage(48V) with 34970 multimeter.
+root@p35x1:~#  echo 0 &gt; /sys/class/p35-audio-io/p35-audio-io/state/phantom_power
+Measure TP_+48V1 voltage(0V) with 34970 multimeter.
+&gt;&gt; Please help to add a return info”Done” after sent the command.
+USB A connection Test
+Test USB A over-current protection IC U31.
+Assert/de-assert enable pin and confirm correct behavior on USBA_VBUS
+Place 3 Ohm load on USBA_VBUS and confirm fault pin is asserted.
+--Set Relay to control 3-ohm load and read USB_V_F voltage is 0V.
+Read USB_HOST_VBUS_CTRL low:
+MIDI Loopback test
+root@p35x1:~# emc-midi-loopback --duration=1
+emc-midi-loopback [1366] starting...
+duration: 00:00:01
+tty device: /dev/ttymxc3

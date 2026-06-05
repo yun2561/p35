@@ -1,0 +1,589 @@
+Agilent_Software_V	1.0	placeholder for tab
+Scan_SN	1	Scan_label
+Wait_on_PCBA	Scan_SN
+Output Voltage	3	1	E3631_P6V	6	1.0
+Output Voltage	4	1	E3631_P25V	8	1.0
+//	Output Voltage	4	1	E3631_N25V	-8	0.5
+Output Voltage	4	2	E3634_P25V	12.4	2.0
+Get_bar	5
+Wait	28000
+Get_bar	10
+//	Wait_on_PCBA	WAIT_25Seconds_CONTINUE....
+Check Voltage	5	101	0.67	0.10	TP_DSP_VREF
+Get_bar	6
+Check_Sovt	13	131	3.0	2	SC_VOLT1
+Wait	200
+Check Voltage	6	102	0.67	0.10	TP_VTT
+Wait	100
+Check Voltage	7	103	1.35	0.15	TP_+1V35
+Wait	100
+Check Voltage	8	104	3.3	0.2	TP_DSP_3V3
+Wait	100
+Get_bar	8
+Check Voltage	9	105	1.2	0.1	TP_+1V2
+Wait	100
+Check Voltage	10	106	1.0	0.1	TP_+1V0
+Wait	100
+Check Voltage	11	107	1.8	0.15	TP_DSP_1V8
+Wait	100
+Check Voltage	12	108	0.9	0.1	TP_VDD_SOC
+Wait	100
+Check Voltage	13	109	5.0	0.3	TP_+5V
+Wait	100
+Check Voltage	14	110	1.8	0.2	TP_VDD_1V8
+Wait	100
+Get_bar	12
+Check Voltage	15	111	1.8	0.2	TP_1V8
+Wait	100
+Check Voltage	15	112	1.8	0.2	TP_NVCC_1V8
+Wait	100
+Check Voltage	13	113	1.1	0.1	TP_DRAM_1V1
+Wait	100
+Check Voltage	14	114	0.9	0.1	TP_VDD_ARM
+Wait	100
+Check Voltage	14	115	5.0	0.2	TP_+5VA_VREF
+Wait	100
+Get_bar	13
+Check Voltage	15	130	-12	0.6	TP_-12V
+Wait	100
+Check Voltage	15	126	-5.0	0.2	TP_-5VA
+Wait	100
+Check Voltage	15	127	1.2	0.1	TP_+1V2
+Wait	100
+Check Voltage	15	128	5.0	0.2	TP_+5VA1
+Wait	100
+Get_bar	14
+Check Voltage	14	129	12.0	0.6	TP_12V
+Wait	100
+Check Voltage	13	122	6.25	0.3	TP_+6V25
+Wait	100
+Check Voltage	13	123	1.8	0.2	TP_IOVDD-YL
+Wait	100
+Check Voltage	13	125	10.4	0.5	TP_BL-LED+
+Wait	100
+Check Voltage	13	124	3.3	0.2	USB_VF
+Get_bar	15
+Check Voltage	13	118	1.8	0.15	TP_SD2
+Relay	26	210	ON
+Wait	300
+Clock	27	4	25000000	300	TP_CLK25M
+Relay	28	210	OFF
+Wait	300
+Relay	26	207	ON
+Get_bar	18
+Wait	300
+Clock	27	4	22579200	300	TP_CLK22M6
+Relay	28	207	OFF
+Wait	300
+Relay	26	220	ON
+Wait	300
+Clock	27	4	8192000	300	TP_CLK+H_/_TP_CLK-H
+Relay	28	220	OFF
+Get_bar	20
+Wait	300
+Relay	26	212	ON
+Clock	27	4	48000	300	TP_FS
+Relay	28	212	OFF
+Wait	300
+Relay	26	213	ON
+Get_bar	21
+Wait	300
+Clock	27	4	12288000	300	TP_SCLK12288
+Relay	28	213	OFF
+Wait	300
+Relay	17	208	ON
+Wait	300
+Clock	18	4	24000000	500	TP_CLKOUT1
+Relay	19	208	OFF
+Wait	300
+Relay	20	209	ON
+Wait	300
+Clock	22	4	32768	2	TP_CLKOUT2
+Relay	23	209	OFF
+Wait	500
+Get_bar	22
+get_SOC_ID	soc_id	i.MX8MP	get_SOC_ID
+get_SOC_Ver	revision	1.1	get_SOC_Ver
+get_SOC_SN	serial_number	get_SOC_SN
+Get_bar	23
+Check_audio_device	Helix_Stadium_Audio	Read_USB_typeC
+Get_firmware_ver	find	stadium-production-test-p35_x1.rootfs-20250425162055.manifest	read_firmware
+Read_shundown_INT	fpgatransfer	12	No_shundown
+Set_32K	32768	Set_RTCCLK
+Wait	100
+Set_32K	32768	Set_RTCCLK
+Wait	100
+Set_32K	32768	Set_RTCCLK
+Wait	300
+Relay	20	206	ON
+Wait	300
+Clock	22	4	32768	4	TP_RTC_CLK
+Relay	23	206	OFF
+//	Set_CLKOUT	24M_32K	Set_24M&32K
+//	Wait_on_PCBA	Plug_into_1/4"_TRS_plug_with_10kohm
+//	Turn_off_CLK	Off_CLK	Turn_off_CLK
+Wait	100
+Set_48V_on	echo	48V_Enable
+get_RTC_name	name	rtc-pcf850630-0051	Read_RTC_name
+Get_bar	24
+get_RTC_date	date	get_RTC_Date
+get_RTC_time	time	get_RTC_Time
+Get_bar	25
+Get_DSP_ID	dspparam	28240cb	get_dsp_id
+Reset_dsp	dspboot	Wrote	Reset_dsp
+DDR3_test	dspparam	0	DDR3_test
+Reset_dsp	dspboot	Wrote	Reset_dsp
+Get_bar	26
+DDR4_test	memtester	Done	DDR4_test
+Get_sd_type	cat	SD	Read_SD
+Get_mmc_type	cat	MMC	Get_mmc_type
+Check Voltage	15	119	48	1.6	TP_TP_48V
+Set_48V_off	echo	48V_Disable
+Read_mmc_status	mmc	SEND_STATUS	Read_mmc_status
+Get_bar	27
+Read_PCA9450	i2cget	0x31	Read_PMIC_PCA9450
+MIDI_Loopback	emc-midi-loopback	successfully	MIDI_Loopback
+Read_UI_FPGA	fpgatransfer	ack_P35UI	Read_UI_FPGA
+Read_UI_i2c	i2ctransfer	 UI_device_id	Read_UI_i2c
+Get_bar	28
+wifi_name	cat	wifi	wifi_name
+wifi_mod_test	./check_wifi_module_comms.sh	pass	wifi_module_test
+Bluetooth_test	hciconfig	bluetooth_info	Bluetooth_module_test
+Check_A2B_I2C	i2ctransfer	0xad	Test_A2B_I2C
+Check_A2B_SPI	fpgatransfer	0xad	Test_A2B_SPI
+Wait	1000
+Ylink_test	i2ctransfer	0xad	Test_Ylink_with_X22
+Wait	500
+Check Voltage	13	120	5.0	0.5	TP_+5V-A2B
+Check Voltage	13	121	24	0.5	TP_+24V-A2B
+Check Voltage	14	132	24	0.5	TP_+24V-A2B-1
+Get_bar	29
+//	************************************************************************
+//	* Test Shutdown
+//	************************************************************************
+Read_shundown_INT	fpgatransfer		1	12	No_shundown_Status@12V
+Read_shundown_INT	fpgatransfer		2	1	Enable_shundown_Check
+Read_shundown_INT	fpgatransfer		3	2	Disable_hardware_shutdown
+Read_shundown_INT	fpgatransfer		1	3	Check_shundown_Status
+Output Voltage	4	2	E3634_P25V	11.3	2.0
+Wait	100
+Get_bar	32
+Read_shundown_INT	fpgatransfer		1	11	Check_shundown_Status@11V
+Output Voltage	4	2	E3634_P25V	12.4	2.0
+Wait	300
+Read_shundown_INT	fpgatransfer		4	4	Reset_FPGA_shutdown
+Read_shundown_INT	fpgatransfer		5	5	Reset_FPGA_shutdown_Status
+Wait	500
+Read_shundown_INT	fpgatransfer		1	12	No_shundown_Status@12V
+Get_bar	43
+//	************************************************************************
+//	* Test Control A-D sense
+//	************************************************************************
+//	Set_control_mode	0x31_0x00	Exp_Control_A
+//	Set_control_mode	0x32_0x00	Exp_Control_B
+//	Set_control_mode	0x33_0x00	Exp_Control_C
+//	Set_control_mode	0x34_0x00	Exp_Control_D
+//	Wait_on_PCBA	Plug_into_1/4"_TRS_plug_with_10kohm
+Control*_sense	control*	0	Control-unplugged
+Set_Pullup_Amp	0xFF	set_pullup_on_Amp_off
+Wait	300
+Set_Pullup_Amp	0xF0	set_pullup_on_Amp_off
+Wait	100
+EXP_FS_OUT_ADC	0x51	3800	4099	Exp_FS_Control_A
+Wait	20
+EXP_FS_OUT_ADC	0x52	3800	4099	Exp_FS_Control_B
+Wait	20
+EXP_FS_OUT_ADC	0x53	3800	4099	Exp_FS_Control_C
+Wait	20
+EXP_FS_OUT_ADC	0x54	3800	4099	Exp_FS_Control_D
+Get_bar	35
+Wait_on_PCBA	Plug_into_1/4"_TRS_plug_with_10kohm
+Control*_sense	control*	1	Control-1/4"plugged
+Wait	30
+EXP_FS_OUT_ADC	0x51	1800	2500	Exp_FS_Control_A
+Wait	10
+EXP_FS_OUT_ADC	0x52	1800	2500	Exp_FS_Control_B
+Wait	10
+EXP_FS_OUT_ADC	0x53	1800	2500	Exp_FS_Control_C
+Wait	10
+EXP_FS_OUT_ADC	0x54	1800	2500	Exp_FS_Control_D
+Set_Pullup_Amp	0xF5	set_Amp_AC_ON_BD_OFF
+Get_bar	37
+Wait	300
+EXP_FS_OUT_ADC	0x51	0	80	Exp_FS_Control_A
+Wait	50
+EXP_FS_OUT_ADC	0x52	1800	2500	Exp_FS_Control_B
+Wait	10
+EXP_FS_OUT_ADC	0x53	0	80	Exp_FS_Control_C
+Wait	50
+EXP_FS_OUT_ADC	0x54	1800	2500	Exp_FS_Control_D
+Set_Pullup_Amp	0xFA	set_Amp_BD_ON_AC_OFF
+Get_bar	38
+Wait	300
+EXP_FS_OUT_ADC	0x51	1800	2500	Exp_FS_Control_A
+Wait	10
+EXP_FS_OUT_ADC	0x52	0	80	Exp_FS_Control_B
+Wait	10
+EXP_FS_OUT_ADC	0x53	1800	2500	Exp_FS_Control_C
+Wait	10
+EXP_FS_OUT_ADC	0x54	0	80	Exp_FS_Control_D
+Get_bar	39
+Set_Pullup_Amp	0xFF	set_Pullup_On_Amp_On
+Wait	100
+Wait_on_PCBA	Unplug_into_1/4"_TRS_plug_with_10kohm
+Wait	20
+//	Control*_sense	control*	0	Control-unplugged
+//	Set_Pullup_Amp	0xF0	set_pullup_on_Amp_off
+Set_control_mode	0x31_0x03	Drum_Control_A
+Set_control_mode	0x32_0x03	Drum_Control_B
+Set_control_mode	0x33_0x03	Drum_Control_C
+Set_control_mode	0x34_0x03	Drum_Control_D
+Set_Pullup_Amp	0xFF	set_Pullup_On_Amp_On
+Get_bar	40
+read_drum_ADC	0x59	0	80	Drum_ADC_Control_A
+Wait	10
+read_drum_ADC	0x5a	0	80	Drum_ADC_Control_B
+Wait	10
+read_drum_ADC	0x5b	0	80	Drum_ADC_Control_C
+Wait	10
+read_drum_ADC	0x5c	0	80	Drum_ADC_Control_D
+Wait	100
+Set_Pullup_Amp	0xFA	set_Amp_BD_ON_AC_OFF
+Wait	100
+Set_Pullup_Amp	0xFF	set_Pullup_On_Amp_On
+Wait	30
+read_drum_ADC	0x59	1000	1500	Drum_ADC_Control_A
+Wait	10
+read_drum_ADC	0x5a	0	80	Drum_ADC_Control_B
+Wait	10
+read_drum_ADC	0x5b	1000	1500	Drum_ADC_Control_C
+Wait	10
+read_drum_ADC	0x5c	0	80	Drum_ADC_Control_D
+Get_bar	42
+//	Set_Pullup_Amp	0xFF	set_Pullup_On_Amp_On
+Wait	100
+Set_Pullup_Amp	0xF5	set_Amp_BD_ON_AC_OFF
+Wait	1000
+Set_Pullup_Amp	0xFF	set_Pullup_On_Amp_On
+Wait	30
+read_drum_ADC	0x59	1000	1500	Drum_ADC_Control_A
+Wait	30
+read_drum_ADC	0x5a	1000	1500	Drum_ADC_Control_B
+Wait	30
+read_drum_ADC	0x5b	1000	1500	Drum_ADC_Control_C
+Wait	30
+read_drum_ADC	0x5c	1000	1500	Drum_ADC_Control_D
+//	************************************************************************
+//	* Test Jack sense
+//	************************************************************************
+//	Ambient_light_check	ambient-light-level	600	Ambient_light_level
+Check Voltage	15	119	0	3	TP_+48V_OFF
+Set_ground_Lift	1	set_open	Set_Lift
+Wait	10
+Check RES	14	137	1000	50	TP_XLR_R_PIN1
+Check RES	14	140	1000	50	TP_XLR_L_PIN1
+Set_ground_Lift	0	set_close	Set_Ground
+Wait	10
+Check RES	14	137	10	10	TP_XLR_R_PIN1
+Check RES	14	140	10	10	TP_XLR_L_PIN1
+Load_dsp	load_sq_dsp.sh	1	Load_sq_mode
+Wait	4000
+Jack_sense	phones	1	JS_Phone_status
+Jack_sense	qtr_out_r	1	JS_L/MONO_out_r_status
+Jack_sense	qtr_out_l	1	JS_RIGHT_out_l_status
+Jack_sense	xlr_out_r	1	JS_xlr_out_r_status
+Jack_sense	return_1   	1	JS_return_1_status
+Jack_sense	return_2	1	JS_return_2_status
+Jack_sense	return_3  	1	JS_return_3_status
+Jack_sense	return_4	1	JS_return_4_status
+Jack_sense	send_1   	1	JS_send_1_status
+Jack_sense	send_2   	1	JS_send_2_status
+Jack_sense	send_3   	1	JS_send_3_status
+Jack_sense	send_4   	1	JS_send_4_status
+Get_bar	45
+//	************************************************************************
+//	* Test SPDIF IN TO SPDIF OUT Loopback mode   
+//	* 1--Analog BAL, 3--Input Digital_UNBAL,4--OUTput Digital BAL
+//	************************************************************************
+Wait	300
+Check Voltage	15	131	3.50	1.5	SC-VOLT
+Wait	200
+Inselectchannel	loop-spdif-in-to-spdif-out.csv	done	SPDIF_In>SPDIF_OUT
+//	Audio_Switch	0	1	2	3	4	3	3	Audio_SW	SPDIFIN_To_SPDIFOUT
+Wait	2000
+Audio_CHA	0	1	1000	-12	RMS_Level	-12.00	0.5	SPDIF_In>SPDIF_OUT	1	dBFS	SPDIFIN_To_SPDIFOUT
+Audio_CHB	0	1	1000	-12	RMS_Level	-12.00	0.5	SPDIF_In>SPDIF_OUT	1	dBFS	SPDIFIN_To_SPDIFOUT
+//	Wait	50
+Get_bar	47
+//	************************************************************************
+//	* GTR1 in -> spdif out.
+//	***********************************************************************
+Inselectchannel	gtr1-in-high-to-spdif-out.csv	done	Gtr1_in_high>SPDIF_OUT
+Wait	100
+Impendence	7	gtr_input_1_impedance	Impedance_7
+//	Relay	20	202	OFF
+//	Audio_Switch	0	9	10	9	10	3	0	Audio_SW	GTR_In1_hi_To_SPDIFOUT
+Wait	100
+Audio_CHA	0	4	1000	0.9	Signal_to_Noise_Ratio	107.5	3	GTR1_In_High>SPDIF_OUT	0	Vpp	GTR_In1_hi_To_SPDIFOUT
+Audio_CHB	0	4	1000	0.9	Signal_to_Noise_Ratio	107.5	3	GTR1_In_High>SPDIF_OUT	0	Vpp	GTR_In1_hi_To_SPDIFOUT
+Audio_CHA	0	8	50	0	FFT_Spectrum	0.5	0.1	GTR1_In_High>SPDIF_OUT	0	Vpp	GTR_In1_hi_To_SPDIFOUT
+Wait	100
+Audio_CHA	0	7	20000	0.9	RMS_Level	FR	0	GTR1_In_High>SPDIF_OUT	0	Vpp	GTR_In1_hi_To_SPDIFOUT
+Get_bar	49
+Inselectchannel	gtr1-in-low-to-spdif-out.csv	done	Gtr1_in_low>SPDIF_OUT
+//	Audio_Switch	0	9	10	9	10	3	0	Audio_SW	GTR_In1_low_To_SPDIFOUT
+Wait	100
+Audio_CHA	0	4	1000	15	Signal_to_Noise_Ratio	114	3	GTR1_In_Low>SPDIF_OUT	0	Vpp	GTR_In1_Low_To_SPDIFOUT
+Audio_CHB	0	4	1000	15	Signal_to_Noise_Ratio	114	3	GTR1_In_Low>SPDIF_OUT	0	Vpp	GTR_In1_Low_To_SPDIFOUT
+Audio_CHA	0	8	50	0	FFT_Spectrum	0.5	0.1	GTR1_In_Low>SPDIF_OUT	0	Vpp	GTR_In1_Low_To_SPDIFOUT
+Wait	100
+Audio_CHA	0	7	20000	13	RMS_Level	FR	0	GTR1_In_Low>SPDIF_OUT	0	Vpp	GTR_In1_Low_To_SPDIFOUT
+//	Audio_Switch	0	9	10	9	10	3	0	Audio_SW	GTR_In1_Low_To_SPDIFOUT-Impedance
+Relay	20	202	ON
+Get_bar	50
+Impendence	0	gtr_input_1_impedance	Impedance_0
+Audio_CHA	0	10	20000	13	RMS_Level	FR	0	GTR1_In_Low_Imp0>SPDIF_OUT	0	Vpp	GTR_In1_Low_To_SPDIFOUT-Impedance
+Impendence	1	gtr_input_1_impedance	Impedance_1
+Audio_CHA	0	11	20000	13	RMS_Level	FR	0	GTR1_In_Low_Imp1>SPDIF_OUT	0	Vpp	GTR_In1_Low_To_SPDIFOUT-Impedance
+Impendence	2	gtr_input_1_impedance	Impedance_2
+Audio_CHA	0	12	20000	13	RMS_Level	FR	0	GTR1_In_Low_Imp2>SPDIF_OUT	0	Vpp	GTR_In1_Low_To_SPDIFOUT-Impedance
+Impendence	3	gtr_input_1_impedance	Impedance_3
+Audio_CHA	0	13	20000	13	RMS_Level	FR	0	GTR1_In_Low_Imp3>SPDIF_OUT	0	Vpp	GTR_In1_Low_To_SPDIFOUT-Impedance
+Impendence	4	gtr_input_1_impedance	Impedance_4
+Audio_CHA	0	14	20000	13	RMS_Level	FR	0	GTR1_In_Low_Imp4>SPDIF_OUT	0	Vpp	GTR_In1_Low_To_SPDIFOUT-Impedance
+Impendence	5	gtr_input_1_impedance	Impedance_5
+Audio_CHA	0	15	20000	13	RMS_Level	FR	0	GTR1_In_Low_Imp5>SPDIF_OUT	0	Vpp	GTR_In1_Low_To_SPDIFOUT-Impedance
+Impendence	6	gtr_input_1_impedance	Impedance_6
+Audio_CHA	0	16	20000	13	RMS_Level	FR	0	GTR1_In_Low_Imp6>SPDIF_OUT	0	Vpp	GTR_In1_Low_To_SPDIFOUT-Impedance
+Impendence	7	gtr_input_1_impedance	Impedance_7
+Audio_CHA	0	17	20000	13	RMS_Level	FR	0	GTR1_In_Low_Imp7>SPDIF_OUT	0	Vpp	GTR_In1_Low_To_SPDIFOUT-Impedance
+Relay	20	202	OFF
+Get_bar	55
+//	************************************************************************
+//	* GTR2 in -> spdif out.
+//	***********************************************************************
+Inselectchannel	gtr2-in-high-to-spdif-out.csv	done	Gtr2_in_high>SPDIF_OUT
+//	Wait	50
+//	Impendence	7	gtr_input_2_impedance	Impedance_7
+Wait	100
+//	Audio_Switch	0	11	12	11	12	3	0	Audio_SW	GTR_In2_hi_To_SPDIFOUT
+Audio_CHA	0	4	1000	0.9	Signal_to_Noise_Ratio	107.5	3	GTR2_In_High>SPDIF_OUT	0	Vpp	GTR_In2_hi_To_SPDIFOUT
+Audio_CHB	0	4	1000	0.9	Signal_to_Noise_Ratio	107.5	3	GTR2_In_High>SPDIF_OUT	0	Vpp	GTR_In2_hi_To_SPDIFOUT
+Audio_CHA	0	8	1000	0	FFT_Spectrum	0.5	0.1	GTR2_In_High>SPDIF_OUT	0	Vpp	GTR_In2_hi_To_SPDIFOUT
+Wait	100
+Audio_CHA	0	7	20000	0.9	RMS_Level	FR	0	GTR2_In_High>SPDIF_OUT	0	Vpp	GTR_In2_hi_To_SPDIFOUT
+Inselectchannel	gtr2-in-low-to-spdif-out.csv	done	Gtr2_in_low>SPDIF_OUT
+//	Audio_Switch	0	11	12	11	12	3	0	Audio_SW	GTR_In2_low_To_SPDIFOUT
+Wait	100
+Audio_CHA	0	4	1000	15	Signal_to_Noise_Ratio	114	3	GTR2_In_Low>SPDIF_OUT	0	Vpp	GTR_In2_Low_To_SPDIFOUT
+Audio_CHB	0	4	1000	15	Signal_to_Noise_Ratio	114	3	GTR2_In_Low>SPDIF_OUT	0	Vpp	GTR_In2_Low_To_SPDIFOUT
+Audio_CHA	0	8	1000	0	FFT_Spectrum	0.5	0.1	GTR2_In_Low>SPDIF_OUT	0	Vpp	GTR_In2_Low_To_SPDIFOUT
+Wait	100
+Audio_CHA	0	7	20000	13	RMS_Level	FR	0	GTR2_In_Low>SPDIF_OUT	0	Vpp	GTR_In2_Low_To_SPDIFOUT
+//	Audio_Switch	0	11	12	11	12	3	0	Audio_SW	GTR_In2_Low_To_SPDIFOUT-Impedance
+Relay	20	202	ON
+Impendence	0	gtr_input_2_impedance	Impedance_0
+Audio_CHA	0	10	20000	13	RMS_Level	FR	0	GTR2_In_Low_Imp0>SPDIF_OUT	0	Vpp	GTR_In2_Low_To_SPDIFOUT-Impedance
+Impendence	1	gtr_input_2_impedance	Impedance_1
+Audio_CHA	0	11	20000	13	RMS_Level	FR	0	GTR2_In_Low_Imp1>SPDIF_OUT	0	Vpp	GTR_In2_Low_To_SPDIFOUT-Impedance
+Impendence	2	gtr_input_2_impedance	Impedance_2
+Audio_CHA	0	12	20000	13	RMS_Level	FR	0	GTR2_In_Low_Imp2>SPDIF_OUT	0	Vpp	GTR_In2_Low_To_SPDIFOUT-Impedance
+Impendence	3	gtr_input_2_impedance	Impedance_3
+Audio_CHA	0	13	20000	13	RMS_Level	FR	0	GTR2_In_Low_Imp3>SPDIF_OUT	0	Vpp	GTR_In2_Low_To_SPDIFOUT-Impedance
+Impendence	4	gtr_input_2_impedance	Impedance_4
+Audio_CHA	0	14	20000	13	RMS_Level	FR	0	GTR2_In_Low_Imp4>SPDIF_OUT	0	Vpp	GTR_In2_Low_To_SPDIFOUT-Impedance
+Impendence	5	gtr_input_2_impedance	Impedance_5
+Audio_CHA	0	15	20000	13	RMS_Level	FR	0	GTR2_In_Low_Imp5>SPDIF_OUT	0	Vpp	GTR_In2_Low_To_SPDIFOUT-Impedance
+Impendence	6	gtr_input_2_impedance	Impedance_6
+Audio_CHA	0	16	20000	13	RMS_Level	FR	0	GTR2_In_Low_Imp6>SPDIF_OUT	0	Vpp	GTR_In2_Low_To_SPDIFOUT-Impedance
+Impendence	7	gtr_input_1_impedance	Impedance_7
+Audio_CHA	0	17	20000	13	RMS_Level	FR	0	GTR2_In_Low_Imp7>SPDIF_OUT	0	Vpp	GTR_In2_Low_To_SPDIFOUT-Impedance
+Relay	20	202	OFF
+Get_bar	57
+//	************************************************************************
+//	* Test Analog MIC In TO SPDIF OUT.ret1-in-low-to-spdif-out.csv
+//	************************************************************************
+Inselectchannel	mic-in-high-to-spdif-out.csv	done	Mic_in_high>SPDIF_OUT
+//	micpre_gain	0	mic_preamp_gain	Set_micpre_gain
+//	Audio_Switch	0	1	2	1	2	3	1	Audio_SW	Mic_In_hi_To_SPDIFOUT
+Audio_CHA	0	4	1000	1	Signal_to_Noise_Ratio	98	3	Mic_In_Hi>SPDIF_OUT	0	Vpp	Mic_In_hi_To_SPDIFOUT
+Audio_CHB	0	4	1000	1	Signal_to_Noise_Ratio	98	3	Mic_In_Hi>SPDIF_OUT	0	Vpp	Mic_In_hi_To_SPDIFOUT
+Audio_CHA	0	8	1000	0	FFT_Spectrum	0.5	0.1	Mic_In_Hi>SPDIF_OUT	0	Vpp	Mic_In_hi_To_SPDIFOUT
+Audio_CHA	0	7	20000	0.9	RMS_Level	FR	0	Mic_In_Hi>SPDIF_OUT	0	Vpp	Mic_In_hi_To_SPDIFOUT
+Inselectchannel	mic-in-low-to-spdif-out.csv	done	Mic_in_low>SPDIF_OUT
+//	Audio_Switch	0	1	2	1	2	3	1	Audio_SW	Mic_In_low_To_SPDIFOUT
+Audio_CHA	0	4	1000	11.5	Signal_to_Noise_Ratio	112	3	Mic_In_Low>SPDIF_OUT	0	Vpp	Mic_In_low_To_SPDIFOUT
+Audio_CHB	0	4	1000	11.5	Signal_to_Noise_Ratio	112	3	Mic_In_Low>SPDIF_OUT	0	Vpp	Mic_In_low_To_SPDIFOUT
+Audio_CHA	0	8	1000	0	FFT_Spectrum	0.5	0.1	Mic_In_Low>SPDIF_OUT	0	Vpp	Mic_In_low_To_SPDIFOUT
+Audio_CHA	0	7	20000	10.2	RMS_Level	FR	0	Mic_In_Low>SPDIF_OUT	0	Vpp	Mic_In_low_To_SPDIFOUT
+micpre_gain	10	mic_preamp_gain	Set_micpre_gain
+Wait	50
+Audio_CHA	0	9	1000	5	RMS_Level	-0.40	0.1	Mic_In_Low>SPDIF_OUT	0	Vpp	Mic_In_low_To_SPDIFOUT
+Audio_CHB	0	9	1000	5	RMS_Level	-0.40	0.1	Mic_In_Low>SPDIF_OUT	0	Vpp	Mic_In_low_To_SPDIFOUT
+Get_bar	59
+//	************************************************************************
+//	* Test Analog Return In TO SPDIF OUT.ret1-in-low-to-spdif-out.csv
+//	************************************************************************
+Inselectchannel	ret1-in-high-to-spdif-out.csv	done	Return1_in_high>SPDIF_OUT
+Wait	50
+//	Audio_Switch	0	1	2	1	2	3	0	Audio_SW	Ret1_In_hi_To_SPDIFOUT	
+Audio_CHA	0	4	1000	1.2	Signal_to_Noise_Ratio	104	3	Ret1_In_High>SPDIF_OUT	0	Vpp	Ret1_In_hi_To_SPDIFOUT
+Audio_CHB	0	4	1000	1.2	Signal_to_Noise_Ratio	104	3	Ret1_In_High>SPDIF_OUT	0	Vpp	Ret1_In_hi_To_SPDIFOUT
+Audio_CHA	0	8	1000	0	FFT_Spectrum	0.5	0.1	Ret1_In_High>SPDIF_OUT	0	Vpp	Ret1_In_hi_To_SPDIFOUT
+Audio_CHA	0	7	20000	1.0	RMS_Level	FR	0	Ret1_In_High>SPDIF_OUT	0	Vpp	Ret1_In_hi_To_SPDIFOUT
+Get_bar	60
+Inselectchannel	ret1-in-low-to-spdif-out.csv	done	Return1_in_low>SPDIF_OUT
+Wait	100
+//	Audio_Switch	0	1	2	1	2	3	0	Audio_SW	Ret1_In_low_To_SPDIFOUT	
+Audio_CHA	0	4	1000	19	Signal_to_Noise_Ratio	113	3	Ret1_In_low>SPDIF_OUT	0	Vpp	Ret1_In_low_To_SPDIFOUT
+Audio_CHB	0	4	1000	19	Signal_to_Noise_Ratio	113	3	Ret1_In_low>SPDIF_OUT	0	Vpp	Ret1_In_low_To_SPDIFOUT
+Audio_CHA	0	8	1000	0	FFT_Spectrum	0.5	0.1	Ret1_In_low>SPDIF_OUT	0	Vpp	Ret1_In_low_To_SPDIFOUT
+Audio_CHA	0	7	20000	17.5	RMS_Level	FR	0	Ret1_In_low>SPDIF_OUT	0	Vpp	Ret1_In_low_To_SPDIFOUT	
+Inselectchannel	ret2-in-high-to-spdif-out.csv	done	Return2_in_high>SPDIF_OUT
+Wait	100
+//	Audio_Switch	0	3	4	3	4	3	0	Audio_SW	Ret2_In_hi_To_SPDIFOUT
+Audio_CHA	0	4	1000	1.2	Signal_to_Noise_Ratio	104	3	Ret2_In_High>SPDIF_OUT	0	Vpp	Ret2_In_hi_To_SPDIFOUT
+Audio_CHB	0	4	1000	1.2	Signal_to_Noise_Ratio	104	3	Ret2_In_High>SPDIF_OUT	0	Vpp	Ret2_In_hi_To_SPDIFOUT
+Audio_CHA	0	8	1000	0	FFT_Spectrum	0.5	0.1	Ret2_In_High>SPDIF_OUT	0	Vpp	Ret2_In_hi_To_SPDIFOUT
+Audio_CHA	0	7	20000	1.0	RMS_Level	FR	0	Ret2_In_High>SPDIF_OUT	0	Vpp	Ret2_In_hi_To_SPDIFOUT
+Inselectchannel	ret2-in-low-to-spdif-out.csv	done	Return2_in_low>SPDIF_OUT
+Wait	100
+//	Audio_Switch	0	3	4	3	4	3	0	Audio_SW	Ret2_In_low_To_SPDIFOUT	
+Audio_CHA	0	4	1000	19	Signal_to_Noise_Ratio	113	3	Ret2_In_low>SPDIF_OUT	0	Vpp	Ret2_In_low_To_SPDIFOUT
+Audio_CHB	0	4	1000	19	Signal_to_Noise_Ratio	113	3	Ret2_In_low>SPDIF_OUT	0	Vpp	Ret2_In_low_To_SPDIFOUT
+Audio_CHA	0	8	1000	0	FFT_Spectrum	0.5	0.1	Ret2_In_low>SPDIF_OUT	0	Vpp	Ret2_In_low_To_SPDIFOUT
+Audio_CHA	0	7	20000	17.5	RMS_Level	FR	0	Ret2_In_low>SPDIF_OUT	0	Vpp	Ret2_In_low_To_SPDIFOUT
+Inselectchannel	ret3-in-high-to-spdif-out.csv	done	Return3_in_high>SPDIF_OUT
+Wait	100
+//	Audio_Switch	0	5	6	5	6	3	0	Audio_SW	Ret3_In_hi_To_SPDIFOUT
+//	Wait	100
+Audio_CHA	0	4	1000	1.2	Signal_to_Noise_Ratio	104	3	Ret3_In_High>SPDIF_OUT	0	Vpp	Ret3_In_hi_To_SPDIFOUT
+Audio_CHB	0	4	1000	1.2	Signal_to_Noise_Ratio	104	3	Ret3_In_High>SPDIF_OUT	0	Vpp	Ret3_In_hi_To_SPDIFOUT
+Audio_CHA	0	8	1000	0	FFT_Spectrum	0.05	0.03	Ret3_In_High>SPDIF_OUT	0	Vpp	Ret3_In_hi_To_SPDIFOUT
+Audio_CHA	0	7	20000	1.0	RMS_Level	FR	0	Ret3_In_High>SPDIF_OUT	0	Vpp	Ret3_In_hi_To_SPDIFOUT
+Inselectchannel	ret3-in-low-to-spdif-out.csv	done	Return3_in_low>SPDIF_OUT
+Wait	50
+//	Audio_Switch	0	5	6	5	6	3	0	Audio_SW	Ret3_In_low_To_SPDIFOUT	
+Audio_CHA	0	4	1000	19	Signal_to_Noise_Ratio	113	3	Ret3_In_low>SPDIF_OUT	0	Vpp	Ret3_In_low_To_SPDIFOUT
+Audio_CHB	0	4	1000	19	Signal_to_Noise_Ratio	113	3	Ret3_In_low>SPDIF_OUT	0	Vpp	Ret3_In_low_To_SPDIFOUT
+Audio_CHA	0	8	1000	0	FFT_Spectrum	0.05	0.03	Ret3_In_low>SPDIF_OUT	0	Vpp	Ret3_In_low_To_SPDIFOUT
+Audio_CHA	0	7	20000	17.5	RMS_Level	FR	0	Ret3_In_low>SPDIF_OUT	0	Vpp	Ret3_In_low_To_SPDIFOUT
+Inselectchannel	ret4-in-high-to-spdif-out.csv	done	Return4_in_high>SPDIF_OUT
+Wait	50
+//	Audio_Switch	0	7	8	7	8	3	0	Audio_SW	Ret4_In_hi_To_SPDIFOUT
+Audio_CHA	0	4	1000	1.2	Signal_to_Noise_Ratio	104	3	Ret4_In_High>SPDIF_OUT	0	Vpp	Ret4_In_hi_To_SPDIFOUT
+Audio_CHB	0	4	1000	1.2	Signal_to_Noise_Ratio	104	3	Ret4_In_High>SPDIF_OUT	0	Vpp	Ret4_In_hi_To_SPDIFOUT
+Audio_CHA	0	8	1000	0	FFT_Spectrum	0.05	0.02	Ret4_In_High>SPDIF_OUT	0	Vpp	Ret4_In_hi_To_SPDIFOUT
+Audio_CHA	0	7	20000	1.0	RMS_Level	FR	0	Ret4_In_High>SPDIF_OUT	0	Vpp	Ret4_In_hi_To_SPDIFOUT
+Inselectchannel	ret4-in-low-to-spdif-out.csv	done	Return4_in_low>SPDIF_OUT
+Wait	50
+//	Audio_Switch	0	7	8	7	8	3	0	Audio_SW	Ret4_In_low_To_SPDIFOUT	
+Audio_CHA	0	4	1000	19	Signal_to_Noise_Ratio	113	3	Ret4_In_low>SPDIF_OUT	0	Vpp	Ret4_In_low_To_SPDIFOUT
+Audio_CHB	0	4	1000	19	Signal_to_Noise_Ratio	113	3	Ret4_In_low>SPDIF_OUT	0	Vpp	Ret4_In_low_To_SPDIFOUT
+Audio_CHA	0	8	1000	0	FFT_Spectrum	0.05	0.02	Ret4_In_low>SPDIF_OUT	0	Vpp	Ret4_In_low_To_SPDIFOUT
+Audio_CHA	0	7	20000	17.5	RMS_Level	FR	0	Ret4_In_low>SPDIF_OUT	0	Vpp	Ret4_In_low_To_SPDIFOUT	
+//	************************************************************************
+//	* Test Instrument function for ALL Outputs			       *
+//	************************************************************************
+Get_bar	62
+Outselectchannel	spdif-L-in-to-analog-outs.csv	done	SPDIF_In>ANALOG_OUT
+Wait	100
+Outputs_Mute	0	mute	done	All_outputs_Unmute
+Set_Instr_Line	0	fx_send_1_inst_level	done	Set_instru_Mode
+Set_Instr_Line	0	fx_send_2_inst_level	done	Set_instru_Mode
+Set_Instr_Line	0	fx_send_3_inst_level	done	Set_instru_Mode
+Set_Instr_Line	0	fx_send_4_inst_level	done	Set_instru_Mode
+Set_Instr_Line	0	xlr_out_level	done	Set_instru_Mode
+Set_Instr_Line	0	qtr_out_level	done	Set_instru_Mode
+//	Audio_Switch	0	11	12	11	12	1	3	Audio_SW	Spdif_In_To_Send1-2_instru	
+Audio_CHA	0	4	1000	0	Signal_to_Noise_Ratio	110	3	SPDIF_In>SEND1_Instr	0	dBFS	Spdif_In_To_Send1-2_instru
+Audio_CHB	0	4	1000	0	Signal_to_Noise_Ratio	110	3	SPDIF_In>SEND2_Instr	0	dBFS	Spdif_In_To_Send1-2_instru
+Audio_CHA	0	8	1000	-Inf	FFT_Spectrum	0.5	0.1	SPDIF_In>SEND1-2_Instr	0	dBFS	Spdif_In_To_Send1-2_instru
+Audio_CHA	0	7	20000	-1	RMS_Level	FR	0	SPDIF_In>SEND1-2_Instr	0	dBFS	Spdif_In_To_Send1-2_instru
+//	Audio_Switch	0	9	10	9	10	1	3	Audio_SW	Spdif_In_To_Send3-4_instru
+Get_bar	65	
+Audio_CHA	0	4	1000	0	Signal_to_Noise_Ratio	110	3	SPDIF_In>SEND3_Instr	0	dBFS	Spdif_In_To_Send3-4_instru
+Audio_CHB	0	4	1000	0	Signal_to_Noise_Ratio	110	3	SPDIF_In>SEND4_Instr	0	dBFS	Spdif_In_To_Send3-4_instru
+Audio_CHA	0	8	1000	-Inf	FFT_Spectrum	0.5	0.1	SPDIF_In>SEND3-4_Inst	0	dBFS	Spdif_In_To_Send3-4_instru
+Audio_CHA	0	7	20000	-1	RMS_Level	FR	0	SPDIF_In>SEND3-4_Inst	0	dBFS	Spdif_In_To_Send3-4_instru
+//	Audio_Switch	0	5	6	5	6	1	3	Audio_SW	Spdif_In_To_XLROUT_L-R_instru	
+Audio_CHA	0	4	1000	0	Signal_to_Noise_Ratio	112	3	SPDIF_In>XLROUT_LR_Instr	0	dBFS	Spdif_In_To_XLROUT_L-R_instru
+Audio_CHB	0	4	1000	0	Signal_to_Noise_Ratio	112	3	SPDIF_In>XLROUT_LR_Instr	0	dBFS	Spdif_In_To_XLROUT_L-R_instru
+Audio_CHA	0	8	1000	-Inf	FFT_Spectrum	0.5	0.1	SPDIF_In>XLROUT_LR_Instr	0	dBFS	Spdif_In_To_XLROUT_L-R_instru
+Audio_CHA	0	7	20000	-1	RMS_Level	FR	0	SPDIF_In>XLROUT_LR_Instr	0	dBFS	Spdif_In_To_XLROUT_L-R_instru
+Get_bar	68
+//	Audio_Switch	0	3	4	3	4	1	3	Audio_SW	Spdif_In_To_GTROUT_L-R_instru	
+Audio_CHA	0	4	1000	0	Signal_to_Noise_Ratio	113	3	SPDIF_In>GTROUT_LR_Instr	0	dBFS	Spdif_In_To_GTROUT_L-R_instru
+Audio_CHB	0	4	1000	0	Signal_to_Noise_Ratio	113	3	SPDIF_In>GTROUT_LR_Instr	0	dBFS	Spdif_In_To_GTROUT_L-R_instru
+Audio_CHA	0	8	1000	-Inf	FFT_Spectrum	0.5	0.1	SPDIF_In>GTROUT_LR_Instr	0	dBFS	Spdif_In_To_GTROUT_L-R_instru
+Audio_CHA	0	7	20000	-1	RMS_Level	FR	0	SPDIF_In>GTROUT_LR_Instr	0	dBFS	Spdif_In_To_GTROUT_L-R_instru
+//	************************************************************************
+//	* Test LINE function for ALL Outputs				       *
+//	************************************************************************
+Get_bar	70
+Set_Instr_Line	1	fx_send_1_inst_level	done	Set_Line_Mode
+Set_Instr_Line	1	fx_send_2_inst_level	done	Set_Line_Mode
+Set_Instr_Line	1	fx_send_3_inst_level	done	Set_Line_Mode
+Set_Instr_Line	1	fx_send_4_inst_level	done	Set_Line_Mode
+Set_Instr_Line	1	qtr_out_level	done	Set_Line_Mode
+Set_Instr_Line	1	xlr_out_level	done	Set_Line_Mode
+Get_bar	73
+//	Audio_Switch	0	11	12	11	12	1	3	Audio_SW	Spdif_In_To_Send1-2_line
+Audio_CHA	0	4	1000	0	Signal_to_Noise_Ratio	110	3	SPDIF_In>SEND1_line	0	dBFS	Spdif_In_To_Send1-2_line
+Audio_CHB	0	4	1000	0	Signal_to_Noise_Ratio	110	3	SPDIF_In>SEND2_line	0	dBFS	Spdif_In_To_Send1-2_line
+Audio_CHA	0	8	1000	-Inf	FFT_Spectrum	0.5	0.1	SPDIF_In>SEND1-2_line	0	dBFS	Spdif_In_To_Send1-2_line
+Audio_CHA	0	7	20000	-1	RMS_Level	FR	0	SPDIF_In>SEND1-2_line	0	dBFS	Spdif_In_To_Send1-2_line
+//	Audio_Switch	0	9	10	9	10	1	3	Audio_SW	Spdif_In_To_Send3-4_line
+Audio_CHA	0	4	1000	0	Signal_to_Noise_Ratio	110	3	SPDIF_In>SEND3_line	0	dBFS	Spdif_In_To_Send3-4_line
+Audio_CHB	0	4	1000	0	Signal_to_Noise_Ratio	110	3	SPDIF_In>SEND4_line	0	dBFS	Spdif_In_To_Send3-4_line
+Audio_CHA	0	8	1000	-Inf	FFT_Spectrum	0.5	0.1	SPDIF_In>SEND3-4_line	0	dBFS	Spdif_In_To_Send3-4_line
+Audio_CHA	0	7	20000	-1	RMS_Level	FR	0	SPDIF_In>SEND3-4_line	0	dBFS	Spdif_In_To_Send3-4_line
+Get_bar	76
+//	Audio_Switch	0	5	6	5	6	1	3	Audio_SW	Spdif_In_To_XLROUT_L-R_line	
+Audio_CHA	0	4	1000	0	Signal_to_Noise_Ratio	113	3	SPDIF_In>XLROUT_LR_line	0	dBFS	Spdif_In_To_XLROUT_L-R_line
+Audio_CHB	0	4	1000	0	Signal_to_Noise_Ratio	113	3	SPDIF_In>XLROUT_LR_line	0	dBFS	Spdif_In_To_XLROUT_L-R_line
+Audio_CHA	0	8	1000	-Inf	FFT_Spectrum	0.6	0.1	SPDIF_In>XLROUT_LR_line	0	dBFS	Spdif_In_To_XLROUT_L-R_line
+Audio_CHA	0	7	20000	-1	RMS_Level	FR	0	SPDIF_In>XLROUT_LR_line	0	dBFS	Spdif_In_To_XLROUT_L-R_line
+//	Audio_Switch	0	3	4	3	4	1	3	Audio_SW	Spdif_In_To_GTROUT_L-R_line
+Audio_CHA	0	4	1000	0	Signal_to_Noise_Ratio	113	3	SPDIF_In>GTROUT_LR_line	0	dBFS	Spdif_In_To_GTROUT_L-R_line
+Audio_CHB	0	4	1000	0	Signal_to_Noise_Ratio	113	3	SPDIF_In>GTROUT_LR_line	0	dBFS	Spdif_In_To_GTROUT_L-R_line
+Audio_CHA	0	8	1000	-Inf	FFT_Spectrum	0.5	0.1	SPDIF_In>GTROUT_LR_line	0	dBFS	Spdif_In_To_GTROUT_L-R_line
+Audio_CHA	0	7	20000	-1	RMS_Level	FR	0	SPDIF_In>GTROUT_LR_line	0	dBFS	Spdif_In_To_GTROUT_L-R_line
+//	Audio_Switch	0	1	2	1	2	1	3	Audio_SW	Spdif_In_To_HP_L-R
+Get_bar	80
+Wait	50
+Audio_CHA	0	4	1000	0	Signal_to_Noise_Ratio	114	3	SPDIF_In>HPOUT_L	0	dBFS	Spdif_In_To_HP_L-R
+Audio_CHB	0	4	1000	0	Signal_to_Noise_Ratio	114	3	SPDIF_In>HPOUT_R	0	dBFS	Spdif_In_To_HP_L-R
+Audio_CHA	0	8	1000	-Inf	FFT_Spectrum	0.5	0.1	SPDIF_In>HPOUT_LR	0	dBFS	Spdif_In_To_HP_L-R
+Audio_CHA	0	7	20000	-1	RMS_Level	FR	0	SPDIF_In>HPOUT_LR	0	dBFS	Spdif_In_To_HP_L-R
+//	************************************************************************
+//	* Test Mute function for ALL Outputs				       *
+//	************************************************************************
+Get_bar	85
+Outputs_Mute	1	mute	done	All_outputs_Mute
+//	Audio_Switch	0	11	12	11	12	1	3	Audio_SW	Spdif_In_To_Send_1-2_mute
+Audio_CHA	0	1	1000	0	RMS_Level	0.02	0.01	SPDIF_In>SEND1_Mute	0	dBFS	Spdif_In_To_Send_1-2_mute
+Audio_CHB	0	1	1000	0	RMS_Level	0.02	0.01	SPDIF_In>SEND2_Mute	0	dBFS	Spdif_In_To_Send_1-2_mute
+//	Audio_Switch	0	9	10	9	10	1	3	Audio_SW	Spdif_In_To_Send_3-4_mute
+Audio_CHA	0	1	1000	0	RMS_Level	0.02	0.01	SPDIF_In>SEND3_Mute	0	dBFS	Spdif_In_To_Send_3-4_mute
+Audio_CHB	0	1	1000	0	RMS_Level	0.02	0.01	SPDIF_In>SEND4_Mute	0	dBFS	Spdif_In_To_Send_3-4_mute
+//	Audio_Switch	0	5	6	5	6	1	3	Audio_SW	Spdif_In_To_XLROUT_L-R_mute
+Audio_CHA	0	1	1000	0	RMS_Level	0.04	0.01	SPDIF_In>XLROUT_L_Mute	0	dBFS	Spdif_In_To_XLROUT_L-R_mute
+Audio_CHB	0	1	1000	0	RMS_Level	0.04	0.01	SPDIF_In>XLROUT_R_Mute	0	dBFS	Spdif_In_To_XLROUT_L-R_mute
+Get_bar	95
+//	Audio_Switch	0	3	4	3	4	1	3	Audio_SW	Spdif_In_To_GTROUT_L-R_mute
+Audio_CHA	0	1	1000	0	RMS_Level	0.02	0.01	SPDIF_In>GTROUT_L_Mute	0	dBFS	Spdif_In_To_GTROUT_L-R_mute
+Audio_CHB	0	1	1000	0	RMS_Level	0.02	0.01	SPDIF_In>GTROUT_R_Mute	0	dBFS	Spdif_In_To_GTROUT_L-R_mute
+//	Audio_Switch	0	1	2	1	2	1	3	Audio_SW	Spdif_In_To_HP_L-R_mute
+Audio_CHA_save	0	1	1000	0	RMS_Level	0.035	0.025	SPDIF_In>HPOUT_L_Mute	0	dBFS	Spdif_In_To_HP_L-R_mute
+Audio_CHB	0	1	1000	0	RMS_Level	0.035	0.025	SPDIF_In>HPOUT_R_Mute	0	dBFS	Spdif_In_To_HP_L-R_mute
+Relay	20	219	ON
+Check Voltage	26	124	0	0.2	USB_V_F(USBA_Protect)
+Wait	200
+Relay	20	219	OFF
+Wait	600
+Check Voltage	26	124	3.3	0.2	USB_V_F
+Get_bar	100
+PassFail	53	Test_Results
+//	Power Down	placeholder for tab
+End	tab

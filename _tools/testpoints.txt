@@ -1,0 +1,61 @@
+﻿FILE: P:\P35\P35 Main and IO board test points.xlsx
+SHEET: Sheet1 68 x 14
+ | Mainboard |  |  |  |  | IO board |  |  |  |  |  |  | 
+ |  | TP_VTT | CLK | TP_CLK49M |  | TP_12V |  |  |  | GUITAR_IN |  |  | 
+ |  | TP_DSP_VREF |  | TP_49M_GND |  | +5VA_VREF1 |  |  |  | GUITAR_IN_G |  |  | 
+ |  | TP_SHUTDOWN_INT |  | TP_CLK22M6 |  | TP_-12V |  |  |  |  |  |  | 
+ |  | TP_+1V0 |  | TP_22M6_GND |  | TP_+5VA1 |  |  |  | GUITAR_IN1 |  |  | 
+ |  | TP_+1V35 |  | TP_CLK25M |  | TP_+6V25 |  | TP_XLR_L_PIN1 |  | GUITAR_IN_G3 |  |  | 
+ |  | TP_DSP_1V8 |  | TP_CLKOUT1 |  | TP_+48V1 |  | TP_XLR_R_PIN1 |  | MIC+ |  |  | 
+ |  | TP_DSP_3V3 |  | TP_CLKOUT2 |  | TP_+1V2 |  | TP_CHGND_XLR |  | MIC- |  |  | 
+ |  | TP_+1V2 |  | TP_RTC_CLKOUT |  | TP_-5VA |  |  |  | TP_M1G |  |  | 
+ |  | TP_+5V |  | TP_GND2 |  | TP_12V_RAW1 |  |  |  | RETURN_1 |  |  | 
+ |  | TP_12V_RAW1 |  | SC_VOLT |  | TP_GND1 |  |  |  | GUITAR_IN_G1 |  |  | 
+ |  | TP_GND1 |  | TP_GND3 |  | TP_GND5 |  |  |  | RETURN_2 |  |  | 
+ |  | TP_VDD_ARM | TO IO BOARD | TP_SDIO+_DEVICE | ------ | TP_SDIO+H |  |  |  | GUITAR_IN_G2 |  |  | 
+ |  | TP_VDD_SOC |  | TP_SDIO-_DEVICE | ------ | TP_SDIO-H |  |  |  | RETURN_3 |  |  | 
+ |  | TP_VDD_3V3 |  | TP_SCLK+_DEVICE | ------ | TP_SCLK+H |  |  |  | GUITAR_IN_G4 |  |  | 
+ |  | TP_VDD_1V8 |  | TP_SCLK-_DEVICE | ------ | TP_SCLK-H |  |  |  | RETURN_4 |  |  | 
+ |  | TP_DRAM_1V1 |  | TP_SSEL+_DEVICE | ------ | TP_SSEL+H |  |  |  | GUITAR_IN_G5 |  |  | 
+ |  | TP_NVCC_1V8 |  | TP_SSEL-_DEVICE | ------ | TP_SSEL-H |  |  |  | TP_FX_SEND1 |  |  | 
+ |  | TP_1V8 |  | TP_CLK+_DEVICE | ------ | TP_CLK+H |  |  |  | TP_FXR_SEND1 |  |  | 
+ |  | TP_SD2 |  | TP_CLK-_DEVICE | ------ | TP_CLK-H |  |  |  | TP_FX1_SEND_G |  |  | 
+ |  | TP_BL_LED+ |  | TP_SDA_DEVICE | ------ | TP_SDA_H |  |  |  | TP_FX_SEND2 |  |  | 
+ |  |  |  | TP_SCL_DEVICE | ------ | TP_SCL_H |  |  |  | TP_FXR_SEND2 |  |  | 
+ |  | TP_USBA_VBUS |  | TP_INT_DEVICE | ------ | TP_INT_H |  |  |  | TP_FX1_SEND_G1 |  |  | 
+ |  | TP_USBA_D- |  | TP_+3V3 | ------ | TP_3V3_H |  |  |  |  |  |  | 
+ | USB | TP_USBA_D+ |  | TP_+5V_J17 | ------ | TP_5V_H |  |  |  | TP_FX_SEND3 |  |  | 
+ |  | TP_USBA_GND |  | TP_GND_J17 | ------ | TP_GND_F |  |  |  | TP_FXR_SEND3 |  |  | 
+ |  | TP_USB0_VBUS1 |  | TP_+12V_RAW_J17 | ------ | TP_+12VOLED |  |  |  | TP_FX1_SEND_G2 |  |  | 
+ |  | TP_USB_D- |  |  |  |  |  |  |  | TP_FX_SEND4 |  |  | 
+ |  | TP_USB_D+ | To IO Board | TP_\CONV_RESET | ------- | TP_CNV_R |  |  |  | TP_FXR_SEND4 |  |  | 
+ |  | TP_USB_GND |  | TP_CONV_I2C_SCL | ------- | TP_CNV_SCL |  |  |  | TP_FX1_SEND_G3 |  |  | 
+ |  | USB_V_F |  | TP_CONV_I2C_SDA | ------- | TP_CNV_SDA |  |  |  | TP_XLR_L_+ |  |  | 
+ |  | TP_+24V_A2B |  | TP_DSP_3_3V | ------- | TP_DSP_3V3 |  |  |  | TP_XLR_L_- |  |  | 
+ |  | TP_+24V_A2B_1 |  | TDM_FS | ------- | TP_FS |  |  |  | TP_XLR_L_AGND |  |  | 
+ | Y-Link  | TP_+24V_A2B_GND |  | TDM_SCLK | ------- | TP_SCLK |  |  |  | TP_XLR_R_+ |  |  | 
+ |  | TP_BP_A2B |  | TDM_D_D1 | ------- | TP_DAC_D1 |  |  |  | TP_XLR_R_- |  |  | 
+ |  | TP_BN_A2B |  | TDM_D_D0 | ------- | TP_DAC_D0 |  |  |  | TP_XLR_R_AGND |  |  | 
+ |  |  |  | TDM_A_D1 | ------- | TP_ADC_D1 |  |  |  | TP_1/4_L |  |  | 
+ |  |  |  | TP_GND9 | ------- | TP_DGND6 |  |  |  | TP_1/4RING_L |  |  | 
+ |  |  |  | TP_GND4 | ------- | TP_DGND5 |  |  |  | TP_1/4_G3 |  |  | 
+ |  |  |  | TP_GND5 | ------- | TP_DGND4 |  |  |  | TP_1/4_R |  |  | 
+ |  |  |  | TP_GND6 | ------- | TP_DGND3 |  |  |  | TP_1/4RING_R |  |  | 
+ |  |  |  | TP_GND7 | ------- | TP_DGND2 |  |  |  | TP_1/4_G4 |  |  | 
+ |  |  |  | TP_GND8 | ------- | TP_DGND1 |  |  |  | HP_L |  |  | 
+ |  |  |  | TDM_A_D0 | ------- | TP_ADC_D0 |  |  |  | HP_R |  |  | 
+ |  | TP_+5V_A2B |  | TP_+12V_RAW | ------- | TP_12V_RAW |  |  |  | HP_GND |  |  | 
+ |  | TP_IOVDD_YL |  | TP_GND | ------- | TP_DGND |  |  |  |  |  |  | 
+ |  | GND_A2B1 |  |  |  |  |  | TP_MIDI-O4 |  | TP_SDIO+D | P20 |  | 
+ |  |  |  |  |  |  |  | TP_MIDI-O5 |  | TP_SDIO-D | P19 |  | 
+ |  |  | To MIDI / SPDIF Board | TP_VDD_3_3V | ------- | TP_3V3_MIDI |  | TP_MIDI_OUT_GND |  | TP_SCLK+D | P18 |  | 
+ |  |  |  | TP_5V | ------- | TP_5V_MIDI |  | TP_MIDI-I4 |  | TP_SCLK-D | P17 |  | 
+ |  |  |  | MIDI_TX | ------- | TP_MIDI_TX |  | TP_MIDI-I5 |  | TP_SSEL+D | P16 |  | 
+ |  |  |  | MIDI_RX | ------- | TP_MIDI_RX |  | TP_RCA-R+ |  | TP_SSEL-D | P15 |  | 
+ |  |  |  | TP_SPDIF_TXD | ------- | TP_SPDIF_TXD |  | TP_RCA-R- |  | TP_CLK+D | P14 |  | 
+ |  |  |  | TP_SPDIF_RXD | ------- | TP_SPDIF_RXD |  | TP_RCA-L+ |  | TP_CLK-D | P13 |  | 
+ |  |  |  | TP_P35_DETECT | ------- | TP_DETECT |  | TP_RCA-L- |  | TP_SDA_D | P12 |  | 
+ |  |  |  | TP_GND_H1 | ------- | TP_GND_MIDI |  | TP_GND4 |  | TP_SCL_D | P11 |  | 
+ |  |  |  |  |  |  |  |  |  | TP_GND4 | P10 |  | 
+ |  |  |  |  |  |  |  |  |  | TP_INT_D | P9 |  | 
+SHEET: Sheet2 1 x 1

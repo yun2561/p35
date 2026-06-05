@@ -1,0 +1,665 @@
+﻿Slide size: 9144000 x 6858000 EMU = 10.00 x 7.50 in
+Num slides: 30
+================================================================================
+
+--- SLIDE 1 (layout: 1_标题幻灯片) ---
+[PICTURE (13)] '图片 1' L=0.00 T=0.01 W=10.00 H=3.14
+[TEXT_BOX (17)] '标题 1' L=0.53 T=4.70 W=7.99 H=0.71
+[PICTURE (13)] '图片 2' L=1.01 T=3.44 W=3.91 H=0.64
+[AUTO_SHAPE (1)] '矩形 6' L=0.67 T=4.85 W=8.86 H=0.84
+    > P35  PCBA测试方案  sz={44.0} fn={'Times New Roman'} b=set() c=set()
+[AUTO_SHAPE (1)] '矩形 6' L=4.92 T=3.36 W=2.98 H=0.91
+    > 深圳群晟  sz={48.0} fn={'Times New Roman'} b=set() c={'0070C0'}
+[TEXT_BOX (17)] '文本框 5' L=8.31 T=6.62 W=1.39 H=0.76
+    > Ver:1.0  sz=set() fn={'等线'} b={True} c=set()
+
+--- SLIDE 2 (layout: DAVIS) ---
+[TABLE (19)] '表格 2' L=0.24 T=0.91 W=8.89 H=3.90
+    TABLE 2x3
+      row0: ['版次', '内容', '日期']
+      row1: ['Ver:1.0', '初版：P35（主板+IO板）PCBA测试方案|1、音频测试：', '26.06.05']
+[TEXT_BOX (17)] 'Rectangle 2' L=0.75 T=0.21 W=3.27 H=0.47
+    > 版本  sz={24.0} fn={'黑体'} b=set() c=set()
+
+--- SLIDE 3 (layout: DAVIS) ---
+[PLACEHOLDER (14)] '灯片编号占位符 3' pos=?
+[GROUP (6)] 'Group 93' L=-0.09 T=0.93 W=9.40 H=5.28
+  [FREEFORM (5)] 'AutoShape 46' L=-0.00 T=0.00 W=0.00 H=0.00
+  [FREEFORM (5)] 'AutoShape 47' L=0.00 T=0.00 W=0.00 H=0.00
+  [GROUP (6)] 'Group 88' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'AutoShape 52' L=0.00 T=0.00 W=0.00 H=0.00
+        >         客户需求与参数  sz=set() fn={'Gulim'} b={True} c=set()
+    [GROUP (6)] 'Group 53' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 54' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 55' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 56' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 57' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 58' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 59' L=0.00 T=0.00 W=0.00 H=0.00
+  [GROUP (6)] 'Group 89' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'AutoShape 51' L=0.00 T=0.00 W=0.00 H=0.00
+        >  设备开发进度  sz=set() fn={'Gulim'} b={True} c=set()
+    [GROUP (6)] 'Group 60' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 61' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 62' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 63' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 64' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 65' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 66' L=0.00 T=0.00 W=0.00 H=0.00
+  [GROUP (6)] 'Group 90' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'AutoShape 50' L=0.00 T=-0.00 W=0.00 H=0.00
+        > 测试方案介绍  sz=set() fn={'Gulim'} b={True} c=set()
+    [GROUP (6)] 'Group 67' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 68' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 69' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 70' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 71' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 72' L=0.00 T=0.00 W=0.00 H=0.00
+      [AUTO_SHAPE (1)] 'Oval 73' L=0.00 T=0.00 W=0.00 H=0.00
+  [GROUP (6)] 'Group 74' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'Oval 75' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'Oval 76' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'Oval 77' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'Oval 78' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'Oval 79' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'Oval 80' L=0.00 T=0.00 W=0.00 H=0.00
+  [GROUP (6)] 'Group 81' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'Oval 82' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'Oval 83' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'Oval 84' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'Oval 85' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'Oval 86' L=0.00 T=0.00 W=0.00 H=0.00
+    [AUTO_SHAPE (1)] 'Oval 87' L=0.00 T=0.00 W=0.00 H=0.00
+[TEXT_BOX (17)] 'Rectangle 2' L=0.51 T=0.21 W=3.27 H=0.47
+    > 目录  sz={24.0} fn={'等线'} b={True} c=set()
+[AUTO_SHAPE (1)] 'AutoShape 50' L=4.82 T=4.02 W=4.46 H=0.56
+    > 测试操作流程  sz=set() fn={'Gulim'} b={True} c=set()
+[AUTO_SHAPE (1)] 'AutoShape 50' L=4.37 T=4.92 W=4.83 H=0.56
+    >    售后及服务  sz=set() fn={'黑体'} b=set() c=set()
+
+--- SLIDE 4 (layout: DAVIS) ---
+[AUTO_SHAPE (1)] '标题 5' L=0.67 T=0.21 W=4.42 H=0.44
+    > 客户需求与参数  sz=set() fn={'等线'} b={False} c=set()
+[TEXT_BOX (17)] '文本框 5' L=0.51 T=0.73 W=8.69 H=1.98
+    > 1.P35（主板+IO板）PCBA功能测试，覆盖电源电压、时钟频率、系统功能及音频性能指标；  sz={14.0} fn={'微软雅黑'} b={False} c=set()
+    > 2.音频测试：Audio Precision APx515音频分析仪 + 音频切换盒（SWM12/SWF12）扩展通道；  sz={14.0} fn={'微软雅黑'} b={False} c=set()
+    > 3.电压测试：GDM8352数字万用表，经订制Relay切换板巡检30+个电压测试点；  sz={14.0} fn={'微软雅黑'} b={False} c=set()
+    > 4.时钟速率测试：选用Keysight 53220A通用频率计数器，经Relay切换板切换8路时钟测试点；  sz={14.0} fn={'微软雅黑'} b={False} c=set()
+    > 5.UUT系统项测试通过Ethernet（SSH）下发指令，软件与现有PCBA测试平台兼容；  sz={14.0} fn={'微软雅黑'} b={False} c=set()
+    > 6.治具为针床压接式设计，气缸自动压合，主板+IO板一次装夹完成全部测试。  sz={14.0} fn={'微软雅黑'} b={False} c=set()
+[TABLE (19)] '表格 1' L=0.42 T=2.81 W=8.30 H=4.19
+    TABLE 20x5
+      row0: ['NO.', '模块/类别', '测试内容', '是否具备测试能力', '测试资源']
+      row1: ['1', '电源电压', '主板+IO板30+个电压测试点（0.67V~48V）', '☑ 是', 'GDM8352+Relay切换板']
+      row2: ['2', '时钟CLOCK', '8路时钟频率测量（32.768kHz~25MHz）', '☑ 是', '53220A频率计数器+Relay切换板']
+      row3: ['3', '模拟音频输入', 'GTR1/2（高/低增益、8档阻抗）、MIC（高/低增益）、', '☑ 是', 'APx515+SWM12切换盒']
+      row4: ['4', '模拟音频输出', 'FX SEND1-4、XLR L/R、1/4" L/R、HP', '☑ 是', 'APx515+SWF12切换盒']
+      row5: ['5', 'SPDIF', 'SPDIF IN→OUT数字环回电平', '☑ 是', 'APx515数字接口']
+      row6: ['6', 'USB', 'USB-C音频设备识别、USB-A VBUS过流保护', '☑ 是', 'SSH+Relay']
+      row7: ['7', 'MIDI', 'MIDI收发环回', '☑ 是', 'SSH指令']
+      row8: ['8', 'WiFi/BT', 'WiFi模块通讯、蓝牙模块检测', '☑ 是', 'SSH指令']
+      row9: ['9', 'A2B/Y-Link', 'A2B I2C/SPI通讯、Y-Link通讯、24V/5V供', '☑ 是', 'SSH+GDM8352']
+      row10: ['10', 'DSP/DDR', 'DSP ID、DDR3 RAM Test、DDR4 memt', '☑ 是', 'SSH指令']
+      row11: ['11', 'eMMC/SD', '器件识别与状态读取', '☑ 是', 'SSH指令']
+      row12: ['12', 'RTC', 'RTC型号/走时校验、32.768kHz时钟输出', '☑ 是', 'SSH+53220A']
+      row13: ['13', 'SOC/固件', 'SOC ID（i.MX8MP）/版本/SN、固件版本、PMI', '☑ 是', 'SSH指令']
+      row14: ['14', 'Jack Sense', '全部插孔在位状态检测', '☑ 是', '需1/4"TRS插头辅助']
+      row15: ['15', 'Control Sense', '表情踏板ADC、Drum触发ADC', '☑ 是', '10kΩ TRS插头辅助']
+      row16: ['16', '48V幻象电源', '48V开/关控制及电压检测', '☑ 是', 'GDM8352']
+      row17: ['17', '关断功能', '11V/12V硬件关断逻辑（程控电源调压）', '☑ 是', '程控电源+FPGA']
+      row18: ['18', '接地Lift', 'XLR PIN1对地阻抗（1kΩ/短路）', '☑ 是', 'GDM8352电阻档']
+      row19: ['19', 'LED/LCD/按键', 'PCBA阶段无UI器件，不在本方案范围', '☐ 否', '整机阶段测试']
+[AUTO_SHAPE (1)] '矩形 9' L=0.35 T=0.72 W=9.23 H=1.93
+
+--- SLIDE 5 (layout: DAVIS) ---
+[TEXT_BOX (17)] '文本框 3' L=0.32 T=0.71 W=9.28 H=3.30
+    > 测试机开发进度如下:   sz={20.0} fn=set() b={True} c=set()
+    > 1天: 启动会议确定产品设计和测试计划  sz={20.0} fn=set() b=set() c=set()
+    > +15天: 审查和锁定测试设计方案  sz={20.0} fn=set() b=set() c=set()
+    > +15天: 机械，软件及电子设计  sz={20.0} fn=set() b=set() c=set()
+    > +15天: 物料采购  sz={20.0} fn=set() b=set() c=set()
+    > +15天: 制造  sz={20.0} fn=set() b=set() c=set()
+    > +10天: 调试与校准  sz={20.0} fn=set() b=set() c=set()
+    > +1天: 交货  sz={20.0} fn=set() b=set() c=set()
+    > +10天: 现场调试验证及输出出货报告.  sz={20.0} fn=set() b=set() c=set()
+[TEXT_BOX (17)] '文本框 4' L=0.59 T=0.21 W=5.00 H=0.50
+    > 设备开发进度  sz={24.0} fn={'等线'} b=set() c=set()
+[PICTURE (13)] '图片 2' L=0.32 T=3.83 W=9.55 H=3.14
+[TEXT_BOX (17)] '文本框 6' L=5.63 T=1.70 W=2.67 H=1.04
+    > 设备开发周期：10-12周  sz={28.0} fn=set() b=set() c=set()
+[AUTO_SHAPE (1)] '矩形标注 5' L=5.41 T=1.70 W=2.89 H=1.04
+
+--- SLIDE 6 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'Rectangle 2' L=0.67 T=0.13 W=4.59 H=0.47
+    > 测试方案介绍-测试治具外观  sz={24.0, 20.0} fn={'黑体', '等线'} b={True} c=set()
+[TEXT_BOX (17)] '文本框 3' L=7.36 T=1.39 W=2.43 H=2.44
+    > 结构说明：  sz={18.0} fn={'微软雅黑'} b={True} c=set()
+    > 1.治具为针床压接式设计，主板+IO板共用一套治具，一次装夹；  sz={12.0} fn={'微软雅黑'} b={False} c={'FF0000'}
+    > 2.双手按下启动按钮，气缸自动压合，探针接触PCBA测试点；  sz={12.0} fn={'微软雅黑'} b={False} c={'FF0000'}
+    > 3.治具与仪器集成于标准测试架内；  sz={12.0} fn={'微软雅黑'} b={False} c={'FF0000'}
+    > 4.更换产品仅需更换治具针床模块及程序，平台可兼容同系列产品。  sz={12.0} fn={'微软雅黑'} b={False} c={'FF0000'}
+[AUTO_SHAPE (1)] '矩形 6' L=3.11 T=0.84 W=1.02 H=0.39
+    > 治具实物参考照片  
+[PICTURE (13)] 'Picture 7' L=0.40 T=1.30 W=6.40 H=5.20
+
+--- SLIDE 7 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'TextBox 1' L=0.67 T=0.16 W=8.90 H=0.50
+    > 测试方案介绍-测试治具参考（现有YGG治具方案）  sz={20.0} fn={'等线'} b={False} c={'000000'}
+[PICTURE (13)] 'Picture 2' L=0.40 T=1.10 W=4.10 H=3.55
+[PICTURE (13)] 'Picture 3' L=4.90 T=1.10 W=4.70 H=2.90
+[AUTO_SHAPE (1)] 'Rounded Rectangle 4' L=0.50 T=4.75 W=3.90 H=0.40
+    > 气动压合治具3D设计（参考）  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 5' L=5.20 T=4.10 W=4.10 H=0.40
+    > 现有YGG测试架实拍  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+[TEXT_BOX (17)] 'TextBox 6' L=0.50 T=5.30 W=9.10 H=1.90
+    > 治具设计思路：  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 1.针床探针对位主板/IO板全部测试点（电压TP、时钟TP，详见《P35 Main and IO board test points》）；  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 2.气缸压合自动对插，避免人工插拔损伤连接器，提升一致性与节拍；  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 3.音频接口（GTR1/2、MIC、RETURN1-4、SEND1-4、XLR、1/4"、HP、SPDIF）经治具线束引出至音频切换盒；  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 4.治具针床模块化设计，更换针床模块及程序即可兼容同系列产品。  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+
+--- SLIDE 8 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'TextBox 1' L=0.67 T=0.16 W=8.90 H=0.50
+    > 测试方案介绍-总体设计思路  sz={20.0} fn={'等线'} b={False} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 2' L=0.42 T=1.20 W=1.32 H=0.95
+    > 上电&扫码  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[LINE (9)] 'Connector 3' L=1.74 T=1.68 W=0.30 H=0.00
+[AUTO_SHAPE (1)] 'Rounded Rectangle 4' L=2.04 T=1.20 W=1.32 H=0.95
+    > 电压巡检  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > GDM8352  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[LINE (9)] 'Connector 5' L=3.36 T=1.68 W=0.30 H=0.00
+[AUTO_SHAPE (1)] 'Rounded Rectangle 6' L=3.66 T=1.20 W=1.32 H=0.95
+    > 时钟测量  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > 53220A  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[LINE (9)] 'Connector 7' L=4.98 T=1.68 W=0.30 H=0.00
+[AUTO_SHAPE (1)] 'Rounded Rectangle 8' L=5.28 T=1.20 W=1.32 H=0.95
+    > 系统项测试  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > SSH指令  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[LINE (9)] 'Connector 9' L=6.60 T=1.68 W=0.30 H=0.00
+[AUTO_SHAPE (1)] 'Rounded Rectangle 10' L=6.90 T=1.20 W=1.32 H=0.95
+    > 音频性能  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > APx515  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[LINE (9)] 'Connector 11' L=8.22 T=1.68 W=0.30 H=0.00
+[AUTO_SHAPE (1)] 'Rounded Rectangle 12' L=8.52 T=1.20 W=1.32 H=0.95
+    > 结果判定  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > 保存/上传  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[TEXT_BOX (17)] 'TextBox 13' L=0.50 T=2.60 W=9.10 H=4.30
+    > 分层测试设计思路：  sz={16.0} fn={'微软雅黑'} b={True} c={'0E6EB9'}
+[TEXT_BOX (17)] 'TextBox 14' L=0.50 T=3.10 W=9.10 H=3.90
+    > 1.先静态后动态：上电后先确认全部电源电压正常，再测量时钟，最后进行系统与音频测试；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    >    一旦前级失败立即停止，避免损坏并快速定位故障层级；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 2.仪器各司其职：APx515专注音频指标、GDM8352专注DC电压、53220A专注频率测量，  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    >    互不干扰，测试程序可优化并行节拍；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 3.通道复用降成本：30+电压点和8路时钟点通过订制Relay切换板复用一台仪器；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    >    音频7路输入/11路输出通过SWM12/SWF12切换盒复用APx515双通道；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 4.平台化兼容：软件沿用现有测试平台架构，通过Ethernet（SSH）控制UUT执行系统项，  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    >    测试项可增删/禁用，数据支持TXT/CSV保存及MES上传；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 5.治具与仪器分离设计：仪器置于测试架内通用化，换产品仅换治具针床与程序。  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+
+--- SLIDE 9 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'Rectangle 2' L=0.60 T=0.12 W=4.45 H=0.47
+    > 测试方案介绍-系统框图  sz={24.0} fn={'等线'} b=set() c=set()
+[AUTO_SHAPE (1)] '圆角矩形 3073' L=1.06 T=2.46 W=1.78 H=1.26
+[AUTO_SHAPE (1)] '圆角矩形 3075' L=7.89 T=2.12 W=1.78 H=0.82
+    > UUT：P35主板+IO板  sz=set() fn={'Arial'} b=set() c=set()
+[AUTO_SHAPE (1)] '圆角矩形 3077' L=4.31 T=3.96 W=1.91 H=0.51
+    > 频率计数器53220A  sz={14.0} fn={'Arial'} b=set() c=set()
+[AUTO_SHAPE (1)] '流程图: 过程 3078' L=3.99 T=1.90 W=2.52 H=3.94
+[AUTO_SHAPE (1)] '流程图: 过程 3079' L=7.80 T=2.02 W=2.00 H=1.23
+[AUTO_SHAPE (1)] '流程图: 过程 3080' L=0.67 T=1.83 W=2.52 H=2.16
+[PICTURE (13)] '内容占位符 3081' L=1.24 T=2.53 W=1.42 H=0.72
+[AUTO_SHAPE (1)] '左右箭头 3083' L=3.27 T=2.66 W=0.63 H=0.16
+[AUTO_SHAPE (1)] '左右箭头 3084' L=6.63 T=2.53 W=1.04 H=0.21
+[AUTO_SHAPE (1)] '矩形标注 3089' L=0.94 T=1.17 W=1.65 H=0.39
+    > 上位机系统  sz=set() fn={'Arial'} b=set() c=set()
+[AUTO_SHAPE (1)] '矩形标注 3090' L=7.70 T=1.16 W=1.65 H=0.39
+    > 测试治具（针床）  sz=set() fn={'Arial'} b=set() c=set()
+[AUTO_SHAPE (1)] '矩形标注 3091' L=4.42 T=1.16 W=1.65 H=0.39
+    > 激励信号  sz=set() fn={'Arial'} b=set() c=set()
+[TEXT_BOX (17)] '文本框 1' L=1.37 T=3.29 W=1.04 H=0.43
+    > 工控机  
+[AUTO_SHAPE (1)] '圆角矩形 3076' L=4.29 T=2.70 W=1.91 H=0.43
+    > 音频分析仪APx515  sz={14.0} fn={'黑体', 'Arial'} b=set() c=set()
+[AUTO_SHAPE (1)] '圆角矩形 3076' L=4.33 T=2.07 W=1.85 H=0.51
+    > 程控电源E3631A+E3634A  sz={14.0} fn={'Arial'} b=set() c=set()
+[AUTO_SHAPE (1)] '圆角矩形 3077' L=4.29 T=3.28 W=1.91 H=0.51
+    > 音频切换盒SWM12/SWF12  sz={14.0} fn=set() b=set() c=set()
+[AUTO_SHAPE (1)] '圆角矩形 3076' L=4.33 T=5.30 W=1.99 H=0.42
+    > 控制箱(Interface+Relay切换板)  sz={14.0} fn={'Arial'} b=set() c=set()
+[AUTO_SHAPE (1)] '圆角矩形 3077' L=4.33 T=4.63 W=1.91 H=0.51
+    > 数字万用表GDM8352  sz={14.0} fn={'Arial'} b=set() c=set()
+[AUTO_SHAPE (1)] '流程图: 过程 3079' L=0.67 T=4.54 W=2.48 H=0.74
+[TEXT_BOX (17)] '文本框 3' L=0.67 T=4.62 W=2.57 H=0.74
+    > 自动扫描枪  
+    > Minde ES4650GHD  sz=set() fn={'+mn-lt'} b=set() c=set()
+[AUTO_SHAPE (1)] '左右箭头 3083' L=1.51 T=4.16 W=0.55 H=0.16
+
+--- SLIDE 10 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'TextBox 1' L=0.67 T=0.16 W=8.90 H=0.50
+    > 测试方案介绍-音频测试框架图（APx515+切换盒）  sz={20.0} fn={'等线'} b={False} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 2' L=0.42 T=1.55 W=1.80 H=3.10
+    > APx515  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > 音频分析仪  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > OUT A/B  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > IN A/B  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > DIO(SPDIF)  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 3' L=3.00 T=0.75 W=2.00 H=0.55
+    > 通讯盒DB25-USB  sz={9.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > (工控机USB控制)  sz={9.0} fn={'微软雅黑'} b={False} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 4' L=3.00 T=1.85 W=2.00 H=0.90
+    > 音频切换盒  sz={10.5} fn={'微软雅黑'} b={False} c={'000000'}
+    > SWM12（输出切换）  sz={10.5} fn={'微软雅黑'} b={False} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 5' L=3.00 T=3.60 W=2.00 H=0.90
+    > 音频切换盒  sz={10.5} fn={'微软雅黑'} b={False} c={'000000'}
+    > SWF12（输入切换）  sz={10.5} fn={'微软雅黑'} b={False} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 6' L=5.85 T=1.20 W=3.60 H=4.55
+[TEXT_BOX (17)] 'TextBox 7' L=6.00 T=1.28 W=3.30 H=0.40
+    > UUT：P35主板+IO板  sz={13.0} fn={'微软雅黑'} b={True} c={'C55A11'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 8' L=6.05 T=1.80 W=3.20 H=1.25
+    > 音频输入（7路）  sz={10.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > GTR1 / GTR2 / MIC  sz={10.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > RETURN 1-4  sz={10.0} fn={'微软雅黑'} b={False} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 9' L=6.05 T=3.45 W=3.20 H=1.25
+    > 音频输出（11路）  sz={10.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > FX SEND1-4 / XLR L/R  sz={10.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 1/4" L/R / HP L/R  sz={10.0} fn={'微软雅黑'} b={False} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 10' L=6.05 T=4.95 W=3.20 H=0.60
+    > SPDIF IN / OUT  sz={10.0} fn={'微软雅黑'} b={False} c={'000000'}
+[LINE (9)] 'Connector 11' L=2.22 T=2.30 W=0.78 H=0.00
+[LINE (9)] 'Connector 12' L=5.00 T=2.30 W=1.05 H=0.00
+[LINE (9)] 'Connector 13' L=5.00 T=4.05 W=1.05 H=0.00
+[LINE (9)] 'Connector 14' L=2.22 T=4.05 W=0.78 H=0.00
+[LINE (9)] 'Connector 15' L=4.00 T=1.30 W=0.00 H=0.55
+[LINE (9)] 'Connector 16' L=1.32 T=4.65 W=0.00 H=0.60
+[LINE (9)] 'Connector 17' L=1.32 T=5.25 W=4.73 H=0.00
+[TEXT_BOX (17)] 'TextBox 18' L=2.00 T=5.32 W=3.60 H=0.35
+    > SPDIF数字环回（APx515 DIO直连）  sz={9.5} fn={'微软雅黑'} b={False} c={'538135'}
+[TEXT_BOX (17)] 'TextBox 19' L=0.42 T=5.95 W=9.16 H=1.35
+    > 设计说明：1.APx515双通道输出经SWM12切换至UUT 7路音频输入，UUT 11路音频输出经SWF12切换回APx515双通道输入，实现全通路覆盖；  sz={10.5} fn={'微软雅黑'} b={False} c={'000000'}
+    > 2.SPDIF数字环回经APx515标配数字接口直接测试；3.切换盒由工控机经DB25-USB通讯盒程控；  sz={10.5} fn={'微软雅黑'} b={False} c={'000000'}
+    > 测试项：RMS电平、SNR信噪比、THD+N（FFT频谱）、频响FR（20Hz-20kHz）、增益、Mute残余噪声、GTR输入8档阻抗。  sz={10.5} fn={'微软雅黑'} b={False} c={'000000'}
+
+--- SLIDE 11 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'TextBox 1' L=0.67 T=0.16 W=8.90 H=0.50
+    > 测试方案介绍-电压测试框架图（GDM8352+Relay切换板）  sz={20.0} fn={'等线'} b={False} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 2' L=0.42 T=1.15 W=1.50 H=0.80
+    > 工控机  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > (测试软件)  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 3' L=2.65 T=1.15 W=1.85 H=0.80
+    > 数字万用表  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > GDM-8352  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 4' L=5.20 T=1.15 W=1.95 H=0.80
+    > Relay切换板  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > （32路→1）  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 5' L=7.85 T=1.15 W=1.75 H=0.80
+    > 治具针床  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > 探针→电压TP  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 6' L=5.20 T=2.45 W=1.95 H=0.60
+    > 控制箱Interface板  sz={10.0} fn={'微软雅黑'} b={False} c={'000000'}
+[LINE (9)] 'Connector 7' L=1.92 T=1.55 W=0.73 H=0.00
+[TEXT_BOX (17)] 'TextBox 8' L=1.95 T=1.18 W=0.70 H=0.30
+    > USB  sz={9.0} fn={'微软雅黑'} b={False} c={'538135'}
+[LINE (9)] 'Connector 9' L=4.50 T=1.55 W=0.70 H=0.00
+[LINE (9)] 'Connector 10' L=7.15 T=1.55 W=0.70 H=0.00
+[LINE (9)] 'Connector 11' L=6.17 T=1.95 W=0.00 H=0.50
+[LINE (9)] 'Connector 12' L=1.20 T=1.95 W=0.00 H=0.80
+[LINE (9)] 'Connector 13' L=1.20 T=2.75 W=4.00 H=0.00
+[TEXT_BOX (17)] 'TextBox 14' L=1.30 T=2.78 W=3.60 H=0.30
+    > USB/串口（Relay通道控制）  sz={9.0} fn={'微软雅黑'} b={False} c={'538135'}
+[TEXT_BOX (17)] 'TextBox 15' L=0.42 T=3.15 W=9.16 H=0.85
+    > 设计说明：全部电压测试点经针床引至Relay切换板，逐路切换至GDM8352测量并自动判定上下限；GDM-8352为5½位双显示万用表（DCV基本精度0.012%，USB程控，最高320读数/秒）；Relay板选用信号继电器干接点切换，避免  sz={10.0} fn={'微软雅黑'} b={False} c={'000000'}
+[TABLE (19)] 'Table 16' L=0.42 T=4.10 W=9.16 H=2.90
+    TABLE 14x4
+      row0: ['测试点（代表）', '标称值', '容差', '说明']
+      row1: ['TP_DSP_VREF / TP_VTT', '0.67V', '±0.10V', 'DSP基准/VTT']
+      row2: ['TP_+1V0 / TP_VDD_SOC / TP_VDD_', '1.0V / 0.9V', '±0.1V', 'SOC内核电源']
+      row3: ['TP_DRAM_1V1 / TP_+1V2', '1.1V / 1.2V', '±0.1V', 'DRAM/1.2V电源']
+      row4: ['TP_+1V35', '1.35V', '±0.15V', 'DDR电源']
+      row5: ['TP_DSP_1V8 / TP_1V8 / TP_NVCC_', '1.8V', '±0.15~0.2V', '1.8V组电源']
+      row6: ['TP_DSP_3V3 / USB_VF', '3.3V', '±0.2V', '3.3V组电源']
+      row7: ['TP_+5V / TP_+5VA_VREF / TP_+5V', '5.0V', '±0.2~0.5V', '5V组电源']
+      row8: ['TP_+6V25', '6.25V', '±0.3V', '模拟供电']
+      row9: ['TP_BL-LED+', '10.4V', '±0.5V', '背光电源']
+      row10: ['TP_12V / TP_-12V', '±12V', '±0.6V', '模拟正负电源']
+      row11: ['TP_-5VA', '-5.0V', '±0.2V', '模拟负电源']
+      row12: ['TP_+24V-A2B / TP_+24V-A2B-1', '24V', '±0.5V', 'A2B总线供电']
+      row13: ['TP_48V', '48V', '±1.6V', '幻象电源(开/关均测)']
+
+--- SLIDE 12 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'TextBox 1' L=0.67 T=0.16 W=8.90 H=0.50
+    > 测试方案介绍-时钟测试框架图（53220A频率计数器+Relay切换板）  sz={20.0} fn={'等线'} b={False} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 2' L=0.42 T=1.15 W=1.50 H=0.80
+    > 工控机  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > (测试软件)  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 3' L=2.65 T=1.15 W=1.85 H=0.80
+    > 频率计数器  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > Keysight 53220A  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 4' L=5.20 T=1.15 W=1.95 H=0.80
+    > Relay切换板  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > （8路→1）  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 5' L=7.85 T=1.15 W=1.75 H=0.80
+    > 治具针床  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+    > 探针→时钟TP  sz={11.0} fn={'微软雅黑'} b={True} c={'000000'}
+[LINE (9)] 'Connector 6' L=1.92 T=1.55 W=0.73 H=0.00
+[TEXT_BOX (17)] 'TextBox 7' L=1.92 T=1.18 W=0.85 H=0.30
+    > USB/LAN  sz={8.5} fn={'微软雅黑'} b={False} c={'538135'}
+[LINE (9)] 'Connector 8' L=4.50 T=1.55 W=0.70 H=0.00
+[LINE (9)] 'Connector 9' L=7.15 T=1.55 W=0.70 H=0.00
+[TEXT_BOX (17)] 'TextBox 10' L=0.42 T=2.15 W=9.16 H=1.15
+    > 仪器选型：Keysight 53220A通用频率计数器——频率范围0.1Hz~350MHz、12位/秒分辨率、单次时间间隔分辨率100ps、LAN/USB程控（LXI），覆盖本产品32.768kHz~25MHz全部时钟且平台余量充足（经济备  sz={10.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 设计说明：8路时钟TP经Relay切换板切换至计数器输入CH1；时钟探针引线尽量短并控制负载电容，差分/小摆幅时钟经治具内缓冲电路转换后测量，避免加载效应影响晶振。  sz={10.0} fn={'微软雅黑'} b={False} c={'000000'}
+[TABLE (19)] 'Table 11' L=0.80 T=3.55 W=8.40 H=3.20
+    TABLE 9x4
+      row0: ['测试点', '标称频率', '容差', '说明']
+      row1: ['TP_CLK25M', '25MHz', '±300Hz', '主时钟']
+      row2: ['TP_CLK22M6', '22.5792MHz', '±300Hz', '音频时钟（44.1kHz系）']
+      row3: ['TP_CLK+H / TP_CLK-H', '8.192MHz', '±300Hz', 'A2B差分时钟（经缓冲）']
+      row4: ['TP_FS', '48kHz', '±300Hz', 'TDM帧时钟/采样率']
+      row5: ['TP_SCLK12288', '12.288MHz', '±300Hz', 'TDM位时钟（48kHz系）']
+      row6: ['TP_CLKOUT1', '24MHz', '±500Hz', 'SOC CLKOUT1']
+      row7: ['TP_CLKOUT2', '32.768kHz', '±2Hz', 'SOC CLKOUT2']
+      row8: ['TP_RTC_CLK', '32.768kHz', '±4Hz', 'RTC时钟（SSH设置32K输出后测量）']
+
+--- SLIDE 13 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'TextBox 1' L=0.67 T=0.16 W=8.90 H=0.50
+    > 测试方案介绍-音频测试项明细（APx515）  sz={20.0} fn={'等线'} b={False} c={'000000'}
+[TABLE (19)] 'Table 2' L=0.30 T=0.85 W=9.40 H=5.90
+    TABLE 16x5
+      row0: ['通路', '激励信号', '测试项', '限值参考', '备注']
+      row1: ['SPDIF IN→SPDIF OUT', '1kHz -12dBFS', 'RMS电平', '-12±0.5dBFS', '数字环回']
+      row2: ['GTR1/2 In(High)→SPDIF OUT', '1kHz 0.9Vpp', 'SNR、THD(FFT)、FR', 'SNR≥107.5dB；THD谱≤0.5%', '高增益档']
+      row3: ['GTR1/2 In(Low)→SPDIF OUT', '1kHz 15Vpp', 'SNR、THD(FFT)、FR', 'SNR≥114dB', '低增益档']
+      row4: ['GTR1/2 输入阻抗档', '20Hz-20kHz扫频', 'FR频响（8档）', '各档频响曲线判定', 'Impedance 0-7']
+      row5: ['MIC In(High)→SPDIF OUT', '1kHz 1Vpp', 'SNR、THD(FFT)、FR', 'SNR≥98dB', '高增益档']
+      row6: ['MIC In(Low)→SPDIF OUT', '1kHz 11.5Vpp', 'SNR、THD(FFT)、FR', 'SNR≥112dB', '低增益档']
+      row7: ['MIC 增益步进', '1kHz，PreAmp +10dB', 'RMS电平', '-0.4±0.1dBFS', '增益精度']
+      row8: ['RETURN1-4 In(High)→SPDIF OUT', '1kHz 1.2Vpp', 'SNR、THD(FFT)、FR', 'SNR≥104dB', '逐路测试']
+      row9: ['RETURN1-4 In(Low)→SPDIF OUT', '1kHz 19Vpp', 'SNR、THD(FFT)、FR', 'SNR≥113dB', '逐路测试']
+      row10: ['SPDIF In→FX SEND1-4', '1kHz 0dBFS', 'SNR、THD(FFT)、FR', 'SNR≥110dB', 'Instrument/Line两种模式']
+      row11: ['SPDIF In→XLR OUT L/R', '1kHz 0dBFS', 'SNR、THD(FFT)、FR', 'SNR≥112~113dB', 'Instrument/Line两种模式']
+      row12: ['SPDIF In→1/4" OUT L/R', '1kHz 0dBFS', 'SNR、THD(FFT)、FR', 'SNR≥113dB', 'Instrument/Line两种模式']
+      row13: ['SPDIF In→HP OUT L/R', '1kHz 0dBFS', 'SNR、THD(FFT)、FR', 'SNR≥114dB', '耳机输出']
+      row14: ['全部输出 Mute', '1kHz 0dBFS', '残余电平', '≤0.02~0.04Vpp', '逐路Mute验证']
+      row15: ['GTR输入阻抗', '—', '输入阻抗', '按设计值判定', 'APx515阻抗测量']
+[TEXT_BOX (17)] 'TextBox 3' L=0.30 T=6.85 W=9.40 H=0.50
+    > 注：限值引用自现有P35 PCBA测试程序（test commands），最终以研发确认的SPEC为准；频响FR均为20Hz-20kHz。  sz={10.0} fn={'微软雅黑'} b={False} c={'FF0000'}
+
+--- SLIDE 14 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'TextBox 1' L=0.67 T=0.16 W=8.90 H=0.50
+    > 测试方案介绍-系统测试项明细（Ethernet/SSH指令）  sz={20.0} fn={'等线'} b={False} c={'000000'}
+[TABLE (19)] 'Table 2' L=0.30 T=0.85 W=9.40 H=6.10
+    TABLE 18x4
+      row0: ['类别', '测试项', '方法/指令', '判定']
+      row1: ['SOC', 'SOC ID / 版本 / SN', 'cat /sys/devices/soc0/*', 'i.MX8MP / 1.1 / SN读取成功']
+      row2: ['固件', '固件版本', 'manifest版本校验', '与目标版本一致']
+      row3: ['DSP', 'DSP ID / DDR3 RAM Test', 'dspparam -i / dspparam -r 1', 'ID=28240cb / 返回0']
+      row4: ['内存', 'DDR4测试', 'memtester', '所有项ok']
+      row5: ['存储', 'eMMC/SD识别与状态', 'fdisk -l / mmc status', '类型与状态正常']
+      row6: ['PMIC', 'PCA9450读取', 'i2cget 0x31', '正常应答']
+      row7: ['RTC', '型号/走时校验', 'hwclock / date', 'rtc-pcf85063，走时正常']
+      row8: ['MIDI', '收发环回', 'emc-midi-loopback', 'successfully']
+      row9: ['UI', 'UI FPGA / UI I2C', 'fpgatransfer / i2ctransfer', 'ack_P35UI / device id']
+      row10: ['无线', 'WiFi模块 / 蓝牙', 'check_wifi_module_comms.sh / h', 'pass / 模块信息正常']
+      row11: ['A2B', 'A2B I2C / SPI通讯', 'i2ctransfer / fpgatransfer', '应答0xad']
+      row12: ['Y-Link', '与X22通讯', 'i2ctransfer', '应答0xad']
+      row13: ['Jack Sense', '全部插孔在位检测', 'jack_sense（人工插入1/4"插头）', '状态=1']
+      row14: ['Control Sense', '踏板ADC / Drum ADC', 'EXP_FS_OUT_ADC / read_drum_ADC', 'ADC值在范围内']
+      row15: ['电源管理', '48V幻象电源 / USB-A保护', '48V使能+GDM8352 / Relay短路VBUS', '48±1.6V / 保护动作&恢复']
+      row16: ['关断功能', '11V/12V硬件关断', '程控电源调压12.4V→11.3V', '关断状态翻转正确']
+      row17: ['接地Lift', 'XLR PIN1对地阻抗', 'Lift开/关 + 电阻测量', '1kΩ±50 / ≤10Ω']
+
+--- SLIDE 15 (layout: DAVIS) ---
+[TABLE (19)] '表格 3' L=0.43 T=0.67 W=9.20 H=6.18
+    TABLE 16x5
+      row0: ['序号', '项目', '型号(接口)', '数量', '备注']
+      row1: ['1', '工控机+显示器', '研华AIMB-506G2/I7-9700/32G/SSD', '1', 'Dell显示器、WIN11']
+      row2: ['2', '音频分析仪', 'Audio Precision APx515', '1', '2通道模拟+数字(SPDIF)接口']
+      row3: ['3', '音频切换盒-输出', 'SWM12', '1', 'APx515输出→UUT各音频输入']
+      row4: ['4', '音频切换盒-输入', 'SWF12', '1', 'UUT各音频输出→APx515输入']
+      row5: ['5', '音频开关通讯盒', 'DB25-USB', '1', '切换盒程控']
+      row6: ['6', '数字万用表', 'GW Instek GDM-8352', '1', '5½位双显示，电压测试']
+      row7: ['7', '通用频率计数器', 'Keysight 53220A', '1', '350MHz，时钟速率测试']
+      row8: ['8', 'Relay切换板', '订制（电压32路+时钟8路）', '2', '受控制箱Interface板控制']
+      row9: ['9', '直流程控电源', 'E3631A+E3634A（或同等）', '2', 'UUT供电、关断测试调压']
+      row10: ['10', '测试治具（针床）', '订制', '1', '主板+IO板测试点压接']
+      row11: ['11', '气动压合结构', '订制', '1', '自动压合/抬起']
+      row12: ['12', '扫码枪', 'Minde ES4650GHD', '1', '主板/IO板SN扫描']
+      row13: ['13', '控制箱', '订制Interface板', '1', 'Relay控制、气缸控制、治具IO']
+      row14: ['14', '线材及其它配件', '订制', '1', '含1/4"TRS辅助插头(10kΩ)']
+      row15: ['15', '测试软件开发', '订制', '1', '兼容现有平台，SSH控制UUT']
+[AUTO_SHAPE (1)] '标题 5' L=0.62 T=0.16 W=6.33 H=0.44
+    > 测试方案介绍-设备主件清单  sz=set() fn={'等线'} b={False} c=set()
+
+--- SLIDE 16 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'TextBox 1' L=0.67 T=0.16 W=8.90 H=0.50
+    > 测试方案介绍-主件仪器：音频分析仪APx515  sz={20.0} fn={'等线'} b={False} c={'000000'}
+[TEXT_BOX (17)] 'TextBox 2' L=0.50 T=0.95 W=9.10 H=0.45
+    > Audio Precision APx515（行业标准音频分析仪）  sz={18.0} fn={'微软雅黑'} b={True} c={'0E6EB9'}
+[TEXT_BOX (17)] 'TextBox 3' L=0.50 T=1.55 W=9.10 H=3.00
+    > ● 2通道模拟输入/输出（平衡/非平衡）；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > ● 标配数字接口（SPDIF/AES3/光纤），直接覆盖本产品SPDIF环回测试；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > ● 典型残余THD+N -106dB，性能满足本产品SNR≥114dB的测试要求并留有余量；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > ● 内置发生器/分析仪：RMS电平、SNR、THD+N、FFT频谱、扫频频响、串扰、增益等全套音频测量；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > ● USB程控，提供APx500软件、API及LabVIEW驱动，便于自动化集成。  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 4' L=0.50 T=4.75 W=9.10 H=1.90
+    > 选型理由：  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 1.与研发实验室音频测试仪器平台一致，产线结果可直接对标设计SPEC；  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 2.现有P35 PCBA测试程序基于AP平台开发，移植风险低、开发周期短；  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 3.双通道+切换盒方案在测试覆盖与成本之间最优。  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+
+--- SLIDE 17 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'Rectangle 2' L=0.60 T=0.12 W=8.18 H=0.47
+    > 测试方案介绍-主件仪器：音频切换盒-输出SWM12  sz={20.0} fn={'黑体'} b={False} c=set()
+[PICTURE (13)] '图片 5' L=0.20 T=0.76 W=2.02 H=0.86
+[PICTURE (13)] '图片 13' L=2.32 T=0.59 W=4.38 H=1.68
+[PICTURE (13)] '图片 14' L=0.59 T=2.73 W=4.27 H=3.98
+[AUTO_SHAPE (1)] '矩形 15' L=5.47 T=3.28 W=3.46 H=2.28
+[TEXT_BOX (17)] '文本框 16' L=5.63 T=3.44 W=3.30 H=1.89
+    > 前面板有 2 个 XLR( 母 ) 连接座和 12 个 XLR( 公 ) 连接座 , 通常作输出开关使用。  
+    > 每个输出开关模块连接两个信号源输出通道 (A&B) 至 12 个设备通道中的任  
+    > 何一个。  
+
+--- SLIDE 18 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'Rectangle 2' L=0.60 T=0.12 W=8.18 H=0.47
+    > 测试方案介绍-主件仪器：音频切换盒-输入SWF12  sz={20.0} fn={'黑体'} b={False} c=set()
+[PICTURE (13)] '图片 4' L=0.20 T=0.76 W=2.02 H=0.86
+[PICTURE (13)] '图片 13' L=2.32 T=0.59 W=4.38 H=1.68
+[PICTURE (13)] '图片 7' L=0.51 T=2.41 W=4.38 H=4.48
+[TEXT_BOX (17)] '文本框 10' L=5.47 T=3.28 W=3.45 H=1.90
+    > 前面板有 2 个 XRL( 公 ) 连接座和 12 个 XLR( 母 ) 连接座 , 通常作输入开关用。每个输入开关模块连接 12 通道中的任何一个通道至两个分析仪输入通道(A&B)。  
+[AUTO_SHAPE (1)] '矩形 11' L=5.47 T=3.28 W=3.46 H=2.28
+
+--- SLIDE 19 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'Rectangle 2' L=0.60 T=0.12 W=8.18 H=0.47
+    > 测试方案介绍-主件仪器：音频开关通讯盒DB25-USB  sz={20.0} fn={'黑体'} b=set() c=set()
+[PICTURE (13)] '图片 4' L=0.20 T=0.76 W=2.02 H=0.86
+[PICTURE (13)] '图片 6' L=0.28 T=1.78 W=4.09 H=2.22
+[PICTURE (13)] '图片 7' L=0.59 T=4.14 W=3.57 H=2.64
+[PICTURE (13)] '图片 8' L=4.61 T=1.62 W=4.45 H=2.38
+[PICTURE (13)] '图片 9' L=4.72 T=4.22 W=4.05 H=2.50
+
+--- SLIDE 20 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'TextBox 1' L=0.67 T=0.16 W=8.90 H=0.50
+    > 测试方案介绍-主件仪器：数字万用表GDM-8352  sz={20.0} fn={'等线'} b={False} c={'000000'}
+[TEXT_BOX (17)] 'TextBox 2' L=0.50 T=0.95 W=9.10 H=0.45
+    > GW Instek GDM-8352（5½位双显示数字万用表）  sz={18.0} fn={'微软雅黑'} b={True} c={'0E6EB9'}
+[TEXT_BOX (17)] 'TextBox 3' L=0.50 T=1.55 W=9.10 H=3.00
+    > ● DCV量程100mV~1000V，基本精度0.012%，完全覆盖0.67V~48V全部电压测试点；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > ● 双显示设计，26种测量功能（DCV/ACV/电阻/二极管/频率等）；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > ● 最高约320读数/秒，30+电压点Relay巡检节拍满足产线要求；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > ● 电阻档复用于接地Lift测试（XLR PIN1对地 1kΩ/短路判定）；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > ● 标配USB接口，SCPI指令程控。  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 4' L=0.50 T=4.75 W=9.10 H=1.90
+    > 设计配合：  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 1.订制Relay切换板（32路）将治具针床各电压TP逐路切换至GDM-8352输入端；  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 2.Relay板由控制箱Interface板驱动，与测试软件时序联动；  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 3.测量回路采用屏蔽双绞线并独立接地，保证mV级测试点精度。  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+
+--- SLIDE 21 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'TextBox 1' L=0.67 T=0.16 W=8.90 H=0.50
+    > 测试方案介绍-主件仪器：频率计数器53220A  sz={20.0} fn={'等线'} b={False} c={'000000'}
+[TEXT_BOX (17)] 'TextBox 2' L=0.50 T=0.95 W=9.10 H=0.45
+    > Keysight 53220A（350MHz通用频率计数器，CLOCK时钟速率测试）  sz={18.0} fn={'微软雅黑'} b={True} c={'0E6EB9'}
+[TEXT_BOX (17)] 'TextBox 3' L=0.50 T=1.55 W=9.10 H=3.00
+    > ● 频率范围0.1Hz~350MHz，12位/秒频率分辨率，单次时间间隔分辨率100ps；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > ● 覆盖本产品32.768kHz~25MHz全部8路时钟，测量精度满足±2Hz（32.768kHz RTC）判定要求；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > ● 内置统计/趋势/直方图分析，便于产线SPC数据分析；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > ● LAN/USB/GPIB程控（LXI Class C）；  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > ● 平台余量充足，可兼容同系列后续产品更高速时钟测试需求。  sz={14.0} fn={'微软雅黑'} b={False} c={'000000'}
+[AUTO_SHAPE (1)] 'Rounded Rectangle 4' L=0.50 T=4.75 W=9.10 H=1.90
+    > 设计配合与备选：  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 1.8路时钟TP经Relay切换板（信号继电器，受Interface板控制）切换至计数器CH1；  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 2.探针引线尽量短并控制负载电容，差分/小摆幅时钟经治具内缓冲电路后测量，避免影响晶振；  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+    > 3.经济备选方案：GW Instek GFC-8270H（2.7GHz）——精度满足但程控/统计功能较弱。  sz={12.0} fn={'微软雅黑'} b={False} c={'000000'}
+
+--- SLIDE 22 (layout: DAVIS) ---
+[TEXT_BOX (17)] 'Rectangle 2' L=0.60 T=0.12 W=8.18 H=0.47
+    > 测试方案介绍-主件仪器：电脑及电源等  sz={24.0} fn={'等线'} b=set() c=set()
+[PICTURE (13)] '图片 1' L=0.83 T=1.31 W=3.56 H=1.88
+[PICTURE (13)] '图片 3' L=6.00 T=0.88 W=3.29 H=2.31
+[PICTURE (13)] '图片 10' L=0.87 T=4.22 W=3.63 H=2.57
+[AUTO_SHAPE (1)] '十字箭头 12' L=4.68 T=3.04 W=1.64 H=1.52
+[AUTO_SHAPE (1)] '矩形 13' L=1.77 T=3.26 W=1.76 H=0.32
+    > 研华工控机  
+[AUTO_SHAPE (1)] '矩形 14' L=6.58 T=3.26 W=1.76 H=0.32
+    > DELL显示器  
+[AUTO_SHAPE (1)] '矩形 16' L=1.77 T=3.75 W=1.83 H=0.32
+    > IT可编程电源  
+
+--- SLIDE 23 (layout: DAVIS) ---
+[AUTO_SHAPE (1)] '标题 5' L=0.62 T=0.16 W=4.62 H=0.44
+    > 测试方案介绍-测试软件简介  sz=set() fn={'等线'} b={False} c=set()
+[AUTO_SHAPE (1)] 'Rectangle 3' L=0.50 T=1.23 W=9.00 H=5.79
+    >      测试软件：采用NI的软件测试平台Labview开发应用程序.  sz={18.0} fn=set() b=set() c=set()
+    >     系统操作简单:可记录所有的测试数据，实现用户的权限管理机种管理，条码管控，参数设定，测试步骤的调整，并可对接MES系统，实现数据的集中管理。  sz={18.0} fn=set() b=set() c=set()
+[PICTURE (13)] '图片 37' L=0.98 T=1.78 W=3.94 H=0.81
+[PICTURE (13)] '图片 40' L=5.24 T=1.78 W=3.86 H=0.86
+[AUTO_SHAPE (1)] '标题 1' L=0.67 T=0.60 W=9.00 H=0.69
+    > 软件方案介绍  sz=set() fn={'Gulim'} b={True} c=set()
+[PICTURE (13)] '图片 2' L=1.78 T=3.28 W=7.17 H=3.43
+
+--- SLIDE 24 (layout: DAVIS) ---
+[PICTURE (13)] '图片 7' L=0.20 T=1.32 W=6.24 H=5.30
+[PICTURE (13)] '图片 1' L=0.28 T=1.47 W=6.09 H=3.93
+[AUTO_SHAPE (1)] '标题 5' L=0.62 T=0.16 W=5.49 H=0.44
+    > 测试方案介绍-测试软件主界面  sz=set() fn={'等线'} b={False} c=set()
+[TEXT_BOX (17)] '文本框 2' L=0.62 T=0.76 W=3.53 H=0.40
+    > 参考界面如下（可以订制）  
+[TEXT_BOX (17)] '文本框 6' L=6.59 T=1.31 W=3.41 H=5.70
+    > 软件主界面拥有的功能：  sz={20.0} fn={'微软雅黑'} b={True} c={'0E6EB9'}
+    > 指示测试状态  sz={20.0} fn={'微软雅黑'} b=set() c={'000000'}
+    > 单项测试结果  sz={20.0} fn={'微软雅黑'} b=set() c={'000000'}
+    > 生产信息显示  sz={20.0} fn={'微软雅黑'} b=set() c={'000000'}
+    > 测试数据的统计分析  sz={20.0} fn={'微软雅黑'} b=set() c={'000000'}
+    > 查询测试结果  sz={20.0} fn={'微软雅黑'} b=set() c={'000000'}
+[AUTO_SHAPE (1)] '五角星 8' L=3.58 T=0.73 W=0.43 H=0.42
+
+--- SLIDE 25 (layout: DAVIS) ---
+[PICTURE (13)] '图片 7' L=0.20 T=1.32 W=6.24 H=5.30
+[AUTO_SHAPE (1)] '标题 5' L=0.62 T=0.16 W=6.28 H=0.44
+    > 测试方案介绍-软件功能调试模式  sz=set() fn={'等线'} b={False} c=set()
+[TEXT_BOX (17)] '文本框 6' L=6.59 T=1.15 W=3.41 H=5.70
+    > 测试工程规划界面主要的功能：  sz={20.0} fn={'微软雅黑'} b={True} c={'0E6EB9'}
+    > 测试项的增加与删除  sz=set() fn={'微软雅黑'} b=set() c={'000000'}
+    > 测试项启用禁用  sz=set() fn={'微软雅黑'} b=set() c={'000000'}
+    > 测试项的顺序与执行逻辑设置  sz=set() fn={'微软雅黑'} b=set() c={'000000'}
+    > 通过该界面能够清晰了解整个测试序列的运行以及测试内容  sz=set() fn={'微软雅黑'} b=set() c=set()
+    > 针对同类型产品进行差异化的测试项微调或者禁用。  sz=set() fn={'微软雅黑'} b=set() c=set()
+[PICTURE (13)] '图片 5' L=0.28 T=1.47 W=6.04 H=3.83
+
+--- SLIDE 26 (layout: DAVIS) ---
+[PICTURE (13)] '图片 7' L=0.20 T=1.32 W=6.24 H=5.30
+[AUTO_SHAPE (1)] '标题 5' L=0.62 T=0.16 W=4.77 H=0.44
+    > 测试方案介绍-测试数据保存  sz=set() fn={'等线'} b={False} c=set()
+[TEXT_BOX (17)] '文本框 6' L=6.59 T=1.15 W=3.41 H=5.70
+    > 测试数据保存：  sz={20.0} fn={'微软雅黑'} b={True} c={'0E6EB9'}
+    > 1.测试结果保存在系统配置文件指定的路径下。  sz=set() fn={'Calibri'} b=set() c=set()
+    > 2.结果数据以TXT格式或CSV格式保存，1个条码1个TXT文档(或所有数据1个CSV文档)，保存内容及格式按客户样板定制。  sz=set() fn={'Calibri'} b=set() c=set()
+    > 3.支持数据上传MES。  sz=set() fn={'Calibri'} b=set() c=set()
+[PICTURE (13)] 'Picture 2' L=0.43 T=1.55 W=5.94 H=3.63
+
+--- SLIDE 27 (layout: DAVIS) ---
+[AUTO_SHAPE (1)] '标题 1' L=0.00 T=0.21 W=4.26 H=0.75
+[AUTO_SHAPE (1)] '标题 5' L=0.82 T=0.16 W=4.46 H=0.44
+    > 测试操作流程  sz=set() fn={'等线'} b={False} c=set()
+[TEXT_BOX (17)] '文本框 2' L=0.51 T=0.99 W=8.96 H=5.22
+    > 开机  sz={15.0} fn={'微软雅黑'} b={True} c=set()
+    > 1. 连接电源：设备接入电源，确认程控电源、APx515、GDM8352、53220A等仪器正常上电。  sz={12.0} fn={'微软雅黑'} b={True} c={'0070C0'}
+    > 2. 连接气源：气动系统接入治具气源接口，气压调至要求范围。  sz={12.0} fn={'微软雅黑'} b={True} c={'0070C0'}
+    > 3. 开启电源：开启测试架总电源，启动工控机，仪器自检。  sz={12.0} fn={'微软雅黑'} b={True} c={'0070C0'}
+    > 4. 登录系统：打开测试软件，输入用户名和密码登录，选择P35机种程序。  sz={12.0} fn={'微软雅黑'} b={True} c={'0070C0'}
+    > 测试准备  sz={15.0} fn={'微软雅黑'} b={True} c=set()
+    > 1. 扫描条码：扫描主板及IO板SN条码；  sz={12.0} fn={'微软雅黑'} b={True} c={'0070C0'}
+    > 2. 放置PCBA：将主板+IO板放入治具定位柱定位；  sz={12.0} fn={'微软雅黑'} b={True} c={'0070C0'}
+    > 3. 启动测试：双手按下“启动”按钮，气缸自动压合，系统自动开始测试。  sz={12.0} fn={'微软雅黑'} b={True} c={'0070C0'}
+    > 测试过程（详见下一页图文）  sz={15.0} fn={'微软雅黑'} b={True} c={'FF0000'}
+    > 1. 自动测试：软件按顺序自动执行 上电→电压巡检→时钟测量→系统项(SSH)→音频性能测试；  sz={12.0} fn={'微软雅黑'} b={True} c={'0070C0'}
+    > 2. 交互测试：需人工辅助时（1/4"TRS插头插拔等Jack/Control Sense项），画面提示作业员操作；  sz={12.0} fn={'微软雅黑'} b={True} c={'0070C0'}
+    > 3. 异常处理：测试FAIL时系统自动报警并标红，根据提示进行处理，必要时停止测试；  sz={12.0} fn={'微软雅黑'} b={True} c={'0070C0'}
+    > 4. 测试结束：气缸自动抬起，测试结果自动保存并可上传MES，PCBA按PASS/FAIL分类放置。  sz={12.0} fn={'微软雅黑'} b={True} c={'0070C0'}
+    > 关机  sz={15.0} fn={'微软雅黑'} b={True} c=set()
+    > 1. 关闭系统：退出测试软件，关闭工控机及各仪器电源。  sz={12.0} fn={'微软雅黑'} b={True} c={'0070C0'}
+    > 2. 断开电源和气源：长期不用时拔掉电源插头，关闭气源阀门。  sz={12.0} fn={'微软雅黑'} b={True} c={'0070C0'}
+
+--- SLIDE 28 (layout: DAVIS) ---
+[AUTO_SHAPE (1)] '标题 5' L=0.62 T=0.16 W=4.29 H=0.44
+    > 测试操作流程  sz={20.0} fn={'等线'} b={False} c=set()
+[AUTO_SHAPE (1)] '流程图: 过程 3078' L=0.62 T=2.44 W=2.75 H=1.14
+[AUTO_SHAPE (1)] '流程图: 过程 3079' L=0.59 T=4.20 W=2.76 H=0.99
+[AUTO_SHAPE (1)] '流程图: 过程 3080' L=0.67 T=0.75 W=2.74 H=0.97
+[AUTO_SHAPE (1)] '左右箭头 3083' L=1.45 T=2.02 W=0.63 H=0.16
+[AUTO_SHAPE (1)] '左右箭头 3084' L=1.50 T=5.41 W=0.59 H=0.21
+[TEXT_BOX (17)] '文本框 2' L=0.83 T=0.76 W=2.44 H=1.01
+    > 扫描条码，将P35主板+IO板放入治具定位针床；  
+[TEXT_BOX (17)] '文本框 4' L=0.75 T=2.49 W=2.45 H=0.86
+    > 双手按下启动按钮，气缸自动压合，开始自动测试  
+[TEXT_BOX (17)] '文本框 5' L=0.83 T=4.38 W=2.25 H=0.70
+    > 测试需要协助部分（交互测试）  
+[AUTO_SHAPE (1)] '左右箭头 3084' L=1.49 T=3.71 W=0.60 H=0.21
+[AUTO_SHAPE (1)] '流程图: 过程 3079' L=0.53 T=5.88 W=2.84 H=1.12
+[TEXT_BOX (17)] '文本框 8' L=0.83 T=5.86 W=2.44 H=0.97
+    > 气缸自动抬起，显示并保存测试结果，PCBA按PASS/FAIL分类放置  sz={16.0} fn=set() b=set() c=set()
+[TEXT_BOX (17)] '文本框 10' L=3.80 T=2.51 W=5.67 H=0.71
+    > 1.电压巡检、时钟测量、系统项（SSH指令）；2.SPDIF环回及模拟音频通路性能测试  
+[TEXT_BOX (17)] '文本框 11' L=5.46 T=4.22 W=2.69 H=0.53
+    > 如：1/4"TRS插头插拔（Jack/Control Sense测试）。  
+[PICTURE (13)] '图片 15' L=4.37 T=4.12 W=0.80 H=0.95
+[AUTO_SHAPE (1)] '流程图: 过程 3078' L=5.24 T=4.22 W=3.44 H=0.78
+[AUTO_SHAPE (1)] '右箭头 17' L=3.50 T=4.54 W=0.32 H=0.16
+[AUTO_SHAPE (1)] '右箭头 18' L=3.42 T=2.88 W=0.32 H=0.16
+[AUTO_SHAPE (1)] '流程图: 过程 3078' L=3.90 T=2.51 W=4.72 H=0.72
+[AUTO_SHAPE (1)] '五角星 25' L=3.98 T=4.38 W=0.43 H=0.42
+
+--- SLIDE 29 (layout: DAVIS) ---
+[AUTO_SHAPE (1)] '标题 1' L=0.00 T=0.21 W=4.26 H=0.75
+[AUTO_SHAPE (1)] '标题 5' L=0.82 T=0.16 W=4.46 H=0.44
+    > 售后及服务  sz=set() fn={'等线'} b={False} c=set()
+[TEXT_BOX (17)] '文本框 4' L=0.43 T=1.07 W=8.87 H=5.37
+    > 1. 技术支持  sz={14.0} fn={'微软雅黑'} b={True} c=set()
+    > 远程支持：24小时在线技术支持，  sz={14.0} fn={'微软雅黑'} b={True} c=set()
+    > 现场支持：在接到通知后的24小时内派遣技术人员到达现场  sz={14.0} fn={'微软雅黑'} b={True} c=set()
+    > 2. 维护保养  sz={14.0} fn={'微软雅黑'} b={True} c=set()
+    > 定期巡检：建议每季度进行一次设备巡检，以确保设备的正常运行。巡检内容包括设备清洁、紧固件检查、电气连接检查等。  sz={14.0} fn={'微软雅黑'} b={True} c=set()
+    > 预防性维护：根据设备的使用情况，我们提供预防性维护服务，包括更换易损件、校准传感器、更新软件等，以延长设备的使用寿命。  sz={14.0} fn={'微软雅黑'} b={True} c=set()
+    > 3. 故障处理  sz={14.0} fn={'微软雅黑'} b={True} c=set()
+    > 快速响应：一旦设备出现故障，通过在线沟通。在最短时间内响应，并提供初步的故障诊断。  sz={14.0} fn={'微软雅黑'} b={True} c=set()
+    > 故障修复：对于需要现场处理的故障，我们将在24小时内派遣技术人员到达现场，进行故障排查和修复。我们将确保设备尽快恢复正常运行。  sz={14.0} fn={'微软雅黑'} b={True} c=set()
+    > 备件支持：我们提供充足的备件库存，确保在需要时能够迅速更换故障部件，减少停机时间。  sz={14.0} fn={'微软雅黑'} b={True} c=set()
+    > 4. 培训服务  sz={14.0} fn={'微软雅黑'} b={True} c=set()
+    > 操作培训：我们提供操作培训，确保您的操作人员能够熟练掌握设备的操作和维护方法。培训内容包括设备启动、参数设置、日常维护等。  sz={14.0} fn={'微软雅黑'} b={True} c=set()
+    > 特殊要求：本项目需要提供程序开发源代码并技术培训；  sz={14.0} fn={'微软雅黑'} b=set() c=set()
+
+--- SLIDE 30 (layout: 标题和内容) ---
+[PICTURE (13)] '图片 1' L=0.12 T=0.21 W=9.81 H=2.86
+[TEXT_BOX (17)] '文本框 7' L=0.98 T=3.28 W=8.05 H=0.72
+    > 以最优质的资源竭诚服务贵公司  sz={40.0} fn={'仿宋'} b={True} c=set()
+[TEXT_BOX (17)] '文本框 4' L=3.58 T=4.14 W=1.95 H=0.91
+    > Q&A  sz={48.0} fn={'Arial'} b={True} c=set()
+[TEXT_BOX (17)] '文本框 6' L=5.00 T=5.64 W=4.93 H=1.78
+    > 深圳市群晟科技有限公司   sz={20.0} fn={'仿宋'} b={True} c=set()
+    > 联系:贺建刚                                  邮箱:jiangang.he@transen-tech.com                                    电话:1363150453  sz={20.0} fn={'仿宋'} b={True} c=set()
+    > 网站：www.transen-tech.com  sz={20.0} fn={'仿宋'} b={True} c=set()
+[TEXT_BOX (17)] '文本框 8' L=0.41 T=6.51 W=3.80 H=0.39
+    > 深圳   /  昆山 /  成都 / 重庆  sz={18.0} fn={'华文楷体'} b=set() c={'FF0000'}
+[PICTURE (13)] '图片 9' L=0.59 T=5.64 W=2.87 H=0.56
+[LINE (9)] '直接连接符 10' L=4.45 T=5.56 W=0.00 H=1.73
